@@ -1,13 +1,15 @@
 OpenRefine Technical Notes
 ================
 
-[XML Import](RefineTechNotes#xml-import)
+[Client/Server Architecture](RefineTechNotes#clientserver-architecture)
 
 [Possibly useful commands](RefineTechNotes#possibly-useful-commands)
 
 [Interesting plugins](RefineTechNotes#interesting-plugins)
 
 [OpenRefine Shortcomings](RefineTechNotes#openrefine-shortcomings)
+
+[XML Import](RefineTechNotes#xml-import)
 
 ___
 
@@ -88,4 +90,3 @@ Client/Server Architecture
 * Running a long operation like reconciling shows a yellow progress message in the upper part of the screen. When many tabs show the same project and an operation is in progress the progress message appears and is updated in both tabs 
 * While a long running operation is in progress, it is still possible to use the UI but operations that modify the project are scheduled and shown as such in the progress message.
     * still it is possible to use facets and updates are realtime
-
