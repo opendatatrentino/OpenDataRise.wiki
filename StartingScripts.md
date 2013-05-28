@@ -3,11 +3,11 @@ Starting Scripts
 
 [Introduction](StartingScripts#introduction)
 
-[OpenRefine refine.bat](StartingScripts#openrefine-refine.bat)
+[OpenRefine refine.bat](StartingScripts#openrefine-refinebat)
 
-[start.bat](StartingScripts#start.bat)
+[start.bat](StartingScripts#startbat)
 
-[dev_start.bat](StartingScripts#dev_start.bat)
+[dev_start.bat](StartingScripts#dev_startbat)
 
 ______
 
@@ -17,6 +17,8 @@ Introduction
 In OpenRefine the starting script Is used to export some CLASSPATH variables, starting the Refine server, running tests, build using ant and cleanup the distribution of Refine. The version of the script currently maintained is the one used for the *NIX operating systems, called refine (and it’s a bash script).
 
 OpenRefine refine.bat
+-----------
+
 The script which works in Windows is called refine.bat . This script is not up-to-date and doesn’t allow the user to perform server-side tests and to specify a custom data dir (the directory where Refine saves their data).
 
 start.bat
