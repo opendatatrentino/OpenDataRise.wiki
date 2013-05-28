@@ -11,6 +11,7 @@ OpenRefine Technical Notes
 
 [XML Import](RefineTechNotes#xml-import)
 
+[Extentions](RefineTechNotes#extentions)
 ___
 
 
@@ -110,3 +111,17 @@ Client/Server Architecture
 * On the request to the ImportingCcontrollerCommand the client pass the JobId and a specific “controller” parameter in order to identify what Importing class to use. Specifically on startup importing process the com.google.refine.importing.DefaultImportingController  is used.
 * The request is passed to the DefaultImportingController and the “subcommand” http parameter is analyzed. 
 * The default subcommand used is “load-raw-data”. If the user select (or changes) the importing format (or check some options) the ImportingControllerCommand is called passing the “update-format-and-options” subcommand and the proper jobId.
+
+Extentions
+----------
+
+The operation of create and deploy an extention is well documented on the OpenRefine Wiki both for server-side and client-side extentions.
+An useful read is the description of the Sample Extention, the extention that should be used as basis for all the other extention. You can find it here: https://github.com/OpenRefine/OpenRefine/wiki/Sample-Extension . 
+
+An important note about extentions is that they could be automatically deployed on Refine but they must be compiled. To create extentions which compile with the Refine project you must create a build.xml inside that with both the "build" and the "clean" Ant target. In addition you have to add your extention on the build.xml which is present in the "extentions" folder.
+
+To understand better how to register a command or an importer or an operation into the controller.js you could see the following page:
+https://github.com/OpenRefine/OpenRefine/wiki/Extension-Points (server side).
+
+Finally a quick look on how to write an extention could be found here: 
+https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension
