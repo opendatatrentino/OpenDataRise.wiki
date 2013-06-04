@@ -72,10 +72,23 @@ todo put affected refine versions
 * It's not possible to resize columns
 * creating project from Ricette trentine, column names are misaligned with column bodies
 * Tried exporting in various formats a file semantified with Named-entity recognition plugin by FreeYourMetaData and using Zemanta service, in all the exported files links of found named entites were not preserved, they were only strings. RDF tutrle format didn't have anything except prefixes, but I didn't set the skeleton before 
-* in column header-> Reconcile->Start reconciling panel, it 
+
+##### Reconciliation
+
+In general, I think we should remove QA and "By judgement" stuff now. 
+
+In column header->Reconcile:
+
+* Start reconciling... panel
   * allows to delete services. We should disable this "feature"
   * Clicking on a service opens a 'Working...' panel that hangs UI. Not good.
-  * In the same panel thre are also buttons to "Add standard service" and "Add named sevice". Maybe we should remove them, or group them under somthing like "Add service.."
+  * In the same panel there are also buttons to "Add standard service" and "Add named sevice". Maybe we should remove them and put them in a separate config panel, or group them under something like "Add service.."
+* Facets: better to delete "By judgement"
+* QA Facets: delete 
+* Actions
+  * turn _topic_ to _entity_
+  * remove "Discard reconciliation judgement"
+
 
 #### Encoding detection
 2.6, d1ce123:  According to [Avian's Blog](http://www.tablix.org/~avian/blog/archives/2011/04/google_refine_tips/), when loading data from a CSV file 
