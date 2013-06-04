@@ -88,7 +88,8 @@ In column header->Reconcile:
 * Actions
   * turn _topic_ to _entity_
   * remove "Discard reconciliation judgement"
-
+* Copy reconciliation data...
+  * seems to be just for judgments stuff, better to delete item for now
 
 #### Encoding detection
 2.6, d1ce123:  According to [Avian's Blog](http://www.tablix.org/~avian/blog/archives/2011/04/google_refine_tips/), when loading data from a CSV file 
