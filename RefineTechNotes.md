@@ -11,7 +11,7 @@ OpenRefine Technical Notes
 
 [XML Import](RefineTechNotes#xml-import)
 
-[Extentions](RefineTechNotes#extentions)
+[Extensions](RefineTechNotes#extensions)
 ___
 
 
@@ -73,6 +73,24 @@ todo put affected refine versions
 * creating project from Ricette trentine, column names are misaligned with column bodies
 * Tried exporting in various formats a file semantified with Named-entity recognition plugin by FreeYourMetaData and using Zemanta service, in all the exported files links of found named entites were not preserved, they were only strings. RDF tutrle format didn't have anything except prefixes, but I didn't set the skeleton before 
 
+##### Reconciliation
+
+In general, I think we should remove QA and "By judgement" stuff now. 
+
+In column header->Reconcile:
+
+* Start reconciling... panel
+  * allows to delete services. We should disable this "feature"
+  * Clicking on a service opens a 'Working...' panel that hangs UI. Not good.
+  * In the same panel there are also buttons to "Add standard service" and "Add named sevice". Maybe we should remove them and put them in a separate config panel, or group them under something like "Add service.."
+* Facets: better to delete "By judgement"
+* QA Facets: delete 
+* Actions
+  * turn _topic_ to _entity_
+  * remove "Discard reconciliation judgement"
+* Copy reconciliation data...
+  * seems to be just for judgments stuff, better to delete item for now
+
 #### Encoding detection
 2.6, d1ce123:  According to [Avian's Blog](http://www.tablix.org/~avian/blog/archives/2011/04/google_refine_tips/), when loading data from a CSV file 
 >Refine autodetects its encoding. However it seems to only look at the first few rows. So in the common case 
@@ -128,16 +146,14 @@ Importing / Create project process
 
 The mapping between command names to call from URL and command class names and mapping between controller names and controller class name is registered from the controller.js and so can be found into the \main\webapp\modules\core\MOD-INF\controller.js. Also take a look into the controller.js of the extensions to see if there are other commands or controller defined.
 
-Extentions
+Extensions
 ----------
 
-The operation of create and deploy an extention is well documented on the OpenRefine Wiki both for server-side and client-side extentions.
-An useful read is the description of the Sample Extention, the extention that should be used as basis for all the other extention. You can find it here: https://github.com/OpenRefine/OpenRefine/wiki/Sample-Extension . 
+The operation of create and deploy an extension is well documented on the OpenRefine Wiki both for server-side and client-side extensions.
+An useful read is the description of the Sample Exsention, the extension that should be used as basis for all the other extension. You can find it [here](https://github.com/OpenRefine/OpenRefine/wiki/Sample-Extension) . 
 
-An important note about extentions is that they could be automatically deployed on Refine but they must be compiled. To create extentions which compile with the Refine project you must create a build.xml inside that with both the "build" and the "clean" Ant target. In addition you have to add your extention on the build.xml which is present in the "extentions" folder.
+An important note about extensions is that they could be automatically deployed on Refine but they must be compiled. To create extensions which compile with the Refine project you must create a build.xml inside that with both the "build" and the "clean" Ant target. In addition you have to add your extension on the build.xml which is present in the "extensions" folder.
 
-To understand better how to register a command or an importer or an operation into the controller.js you could see the following page:
-https://github.com/OpenRefine/OpenRefine/wiki/Extension-Points (server side).
+To understand better how to register a command or an importer or an operation into the controller.js you could see the [this page (server side)](https://github.com/OpenRefine/OpenRefine/wiki/Extension-Points).
 
-Finally a quick look on how to write an extention could be found here: 
-https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension
+Finally a quick look on how to write an extension could be found [here](https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension)
