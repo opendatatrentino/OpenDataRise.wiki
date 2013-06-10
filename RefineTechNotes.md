@@ -3,6 +3,8 @@ OpenRefine Technical Notes
 
 [Client/Server Architecture](RefineTechNotes#clientserver-architecture)
 
+[Importing / Create project process](RefineTechNotes#importing--create-project-process)
+
 [Possibly useful commands](RefineTechNotes#possibly-useful-commands)
 
 [Interesting plugins](RefineTechNotes#interesting-plugins)
