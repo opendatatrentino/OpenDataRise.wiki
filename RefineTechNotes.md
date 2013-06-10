@@ -107,10 +107,26 @@ Client/Server Architecture
 * Both LongRunningProcess and QuickHistoryEntryProcess are in package com.google.refine.process) and extend the abstract class com.google.refine.process.Process;
 * Processes are managed by the com.google.refine.process.ProcessManager. An instance of ProcessManager is present in each project. projectInstance.ProcessManager.queueProcess is called by the method Command.performProcessAndRespond which is used in most of the command classes. This method is responsible to queue processes and run them when the current running process have finished.
 * To create a new project there are two ways used. One is a “legacy way” and uses the com.google.refine.commands.project.CreateProjectCommand class. The way used by the GUI uses another command class called com.google.refine.commands.importing.ImportingControllerCommand
+
+
+Importing / Create project process
+----------
+
 * First of all to create a new project in the new manner a specific request to com.google.refine.commands.importing.CreateImportingJobCommand is sent in order to get a JobId. The JobId is a sort of “token” to pass to the next com.google.refine.commands.importing.ImportingControllerCommand.
-* On the request to the ImportingCcontrollerCommand the client pass the JobId and a specific “controller” parameter in order to identify what Importing class to use. Specifically on startup importing process the com.google.refine.importing.DefaultImportingController  is used.
+
+* For all the next operations the ImportingControllerCommand is called. In the POST body the options and the content are passed. For each call in URL some parameters are passed:
+	* The JobID;
+	* The controller you want to call, in order to identify what Importing class to use. These classes should implement com.google.refine.importing.ImportingController. I saw DefaultImportingController only;
+	* The subCommand you want to call. This parameter is specific of DefaultImportingController and is parsed internally from it.
+
 * The request is passed to the DefaultImportingController and the “subcommand” http parameter is analyzed. 
-* The default subcommand used is “load-raw-data”. If the user select (or changes) the importing format (or check some options) the ImportingControllerCommand is called passing the “update-format-and-options” subcommand and the proper jobId.
+	* The first subcommand used is “load-raw-data”. In the BODY a form-data content is required. This could be a file stream or the URL (or the position) of the importing file.
+	* When the user select (or changes) the importing format (or check some options) the ImportingControllerCommand is called passing the “update-format-and-options” subcommand and the proper jobId in URL. Format and options are passed in POST body as a JSON object. This step is optional, since you can specify format and option at the next step.
+	* Finally the "create-project" subCommand is passed to the ImportingControllerCommand in order to create the project. In the request you must send confirmation about format and options. If the operation ends correctly you will receive the ProjectID as output.
+
+* In order to monitor the status from a call to another you can call the com.google.refine.commands.importing.GetImportingJobStatusCommand.
+
+The mapping between command names to call from URL and command class names and mapping between controller names and controller class name is registered from the controller.js and so can be found into the \main\webapp\modules\core\MOD-INF\controller.js. Also take a look into the controller.js of the extensions to see if there are other commands or controller defined.
 
 Extentions
 ----------
