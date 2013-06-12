@@ -1,5 +1,4 @@
-
-![Refine diagrams](https://github.com/opendatatrentino/OpenDataRise/wiki/refine-diagrams.png)
+![Refine diagrams](https://github.com/opendatatrentino/OpenDataRise/wiki/images/refine-diagrams.png)
 
 
 
