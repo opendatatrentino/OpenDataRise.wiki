@@ -1,7 +1,6 @@
 
-<p align="center">
-  <img alt="Refine diagrams" src="https://raw.github.com/opendatatrentino/OpenDataRise/wiki/refine-diagrams.png"/>
-</p>
+![Refine diagrams](https://github.com/opendatatrentino/OpenDataRise/wiki/refine-diagrams.png)
+
 
 
 Refine Architecture
