@@ -2,8 +2,7 @@
 
 
 
-Refine Architecture
---------------------------
+
 * Multiple tabs of OpenRefine can be opened simultaneously. Each tab can show a different project.
 * Each project is opened in a page with an url address indicating the project id, like http://localhost:3333/project?project=1383769503667
 * Running a long operation like reconciling shows a yellow progress message in the upper part of the screen. When many tabs show the same project and an operation is in progress the progress message appears and is updated in both tabs 
