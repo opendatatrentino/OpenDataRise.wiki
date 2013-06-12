@@ -15,7 +15,7 @@ OpenRefine Technical Notes
 ___
 
 
-Refine architecture is described [here]([Client/Server Architecture](RefineArchitecture)
+Refine architecture is described in [Refine Architecture]([Client/Server Architecture](RefineArchitecture) page.
 
 XML Import
 --------------
