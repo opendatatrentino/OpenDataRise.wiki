@@ -1,8 +1,11 @@
 ![Refine diagrams](https://github.com/opendatatrentino/OpenDataRise/wiki/images/refine-diagrams.png)
 
 [Servlet](Refine Architecture#servlet)
+
 [Multithreading](Refine Architecture#multithreading)
+
 [Commands](Refine Architecture#commands)
+
 [Various](Refine Architecture#various)
 
 _______
