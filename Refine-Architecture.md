@@ -30,3 +30,7 @@
 * Both LongRunningProcess and QuickHistoryEntryProcess are in package com.google.refine.process and extend the abstract class com.google.refine.process.Process;
 * Processes are managed by the com.google.refine.process.ProcessManager. An instance of ProcessManager is present in each project. projectInstance.ProcessManager.queueProcess is called by the method Command.performProcessAndRespond which is used in most of the command classes. This method is responsible to queue processes and run them when the current running process have finished.
 * To create a new project there are two ways. One is a “legacy way” and uses the com.google.refine.commands.project.CreateProjectCommand class. The GUI uses instead another command class called com.google.refine.commands.importing.ImportingControllerCommand
+
+
+### Export
+* Export is done only with rows currently selected by the facets
