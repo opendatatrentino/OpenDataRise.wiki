@@ -1,5 +1,20 @@
 ![Refine diagrams](https://github.com/opendatatrentino/OpenDataRise/wiki/images/refine-diagrams.png)
 
+[Servlet](Refine Architecture#servlet)
+[Multithreading](Refine Architecture#multithreading)
+[Commands](Refine Architecture#commands)
+[Various](Refine Architecture#various)
+
+_______
+
+### Servlet
+* The servlet com.google.refine.RefineServlet manages the interaction between the client-side of the application (web interface) and the server-side;
+* The RefineServlet is not actually a simple servlet because it extends the Butterfly servlet main class (source in src of libraries);
+* Each action performed by the UI corresponds to a specific URL and the URL is mapped to a command. 
+* The mapping between URL actions and commands is contained into the Map<String, Command> commands into the RefineServlet class. This map is filled by the main\webapp\modules\core\MOD-INF\controller.js  ( where ??  when ??)
+* Each command is a “masquerade” servlet. It is not actually a servlet, it’s a normal class with some methods: doGet, doPost which processes the input from the servlet and write the output directly on HttpResponse;
+* The RefineServlet passes HttpServletRequest and HttpServletResponse to the respective command methods (doGet for a GET request, doPost for a POST request);
+
 
 ### Multithreading
 
@@ -9,13 +24,6 @@
 * While a long running operation is in progress, it is still possible to use the UI but operations that modify the project are scheduled and shown as such in the progress message.
     * still it is possible to use facets and updates are realtime
 
-### Servlet
-* The servlet com.google.refine.RefineServlet manages the interaction between the client-side of the application (web interface) and the server-side;
-* The RefineServlet is not actually a simple servlet because it extends the Butterfly servlet main class (source in src of libraries);
-* Each action performed by the UI corresponds to a specific URL and the URL is mapped to a command. 
-* The mapping between URL actions and commands is contained into the Map<String, Command> commands into the RefineServlet class. This map is filled by the main\webapp\modules\core\MOD-INF\controller.js  ( where ??  when ??)
-* Each command is a “masquerade” servlet. It is not actually a servlet, it’s a normal class with some methods: doGet, doPost which processes the input from the servlet and write the output directly on HttpResponse;
-* The RefineServlet passes HttpServletRequest and HttpServletResponse to the respective command methods (doGet for a GET request, doPost for a POST request);
 
 ### Commands
 * The basic Command class is the abstract class com.google.refine.commands.Command.  Commands are stateless and use only static methods
