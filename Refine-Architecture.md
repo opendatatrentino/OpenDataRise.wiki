@@ -12,7 +12,7 @@
 
 [Various](Refine Architecture#various)
 
-
+[Extensions](Refine Architecture#extensions)
 
 _______
 
@@ -70,5 +70,17 @@ _______
 * In order to monitor the status from a call to another you can call the com.google.refine.commands.importing.GetImportingJobStatusCommand.
 
 The mapping between command names to call from URL and command class names and mapping between controller names and controller class name is registered from the controller.js and so can be found into the \main\webapp\modules\core\MOD-INF\controller.js. Also take a look into the controller.js of the extensions to see if there are other commands or controller defined.
+
+Extensions
+----------
+
+The operation of create and deploy an extension is well documented on the OpenRefine Wiki both for server-side and client-side extensions.
+An useful read is the description of the Sample Exsention, the extension that should be used as basis for all the other extension. You can find it [here](https://github.com/OpenRefine/OpenRefine/wiki/Sample-Extension) . 
+
+An important note about extensions is that they could be automatically deployed on Refine but they must be compiled. To create extensions which compile with the Refine project you must create a build.xml inside that with both the "build" and the "clean" Ant target. In addition you have to add your extension on the build.xml which is present in the "extensions" folder.
+
+To understand better how to register a command or an importer or an operation into the controller.js you could see the [this page (server side)](https://github.com/OpenRefine/OpenRefine/wiki/Extension-Points).
+
+Finally a quick look on how to write an extension could be found [here](https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension)
 
 ### Various
