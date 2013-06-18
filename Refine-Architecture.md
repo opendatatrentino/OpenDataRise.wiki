@@ -10,8 +10,6 @@
 
 [Project creation](Refine Architecture#project-creation)
 
-[Various](Refine Architecture#various)
-
 [Extensions](Refine Architecture#extensions)
 
 _______
@@ -83,4 +81,3 @@ To understand better how to register a command or an importer or an operation in
 
 Finally a quick look on how to write an extension could be found [here](https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension)
 
-### Various
