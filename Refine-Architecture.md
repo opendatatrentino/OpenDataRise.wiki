@@ -6,6 +6,10 @@
 
 [Commands](Refine Architecture#commands)
 
+[Faceted browsing](Refine Architecture#faceted-browsing)
+
+[Project creation](Refine Architecture#project-creation)
+
 [Various](Refine Architecture#various)
 
 
@@ -29,6 +33,12 @@ _______
 * While a long running operation is in progress, it is still possible to use the UI but operations that modify the project are scheduled and shown as such in the progress message.
     * still it is possible to use facets and updates are realtime
 
+#### Processes
+
+* Both LongRunningProcess and QuickHistoryEntryProcess are in package com.google.refine.process and extend the abstract class com.google.refine.process.Process;
+* Processes are managed by the com.google.refine.process.ProcessManager. An instance of ProcessManager is present in each project. projectInstance.ProcessManager.queueProcess is called by the method Command.performProcessAndRespond which is used in most of the command classes. This method is responsible to queue processes and run them when the current running process have finished.
+* Operations are directly connected with Processes. Operations which requires a long time to be performed are “incapsulated” into LongRunningProcess. I've found only two operations which require LongRunningProcess: ColumnAdditionByFetchingURLsOperation, ReconOperation. ExtendDataOperation (used by Freebase extension). 
+* short operations are executed into QuickHistoryEntryProcess 
 
 ### Commands
 * The basic Command class is the abstract class com.google.refine.commands.Command.  Commands are stateless and use only static methods
@@ -37,11 +47,12 @@ _______
 * Each command extends the abstract class com.google.refine.commands.Command and many commands implement their own way to write the response (without using standard ways provided by the com.google.refine.commands.Command abstract class);
 * A lot of commands parse the request and then calls Operation objects. These objects extends the abstract class com.google.refine.model.AbstractOperation.
 
-### Various
-* Operations are directly connected with Processes. Operations which requires a long time to be performed are “incapsulated” into LongRunningProcess. I've found only two operations which require LongRunningProcess: ColumnAdditionByFetchingURLsOperation, ReconOperation. ExtendDataOperation (used by Freebase extension). 
-* short operations are executed into QuickHistoryEntryProcess 
-* Both LongRunningProcess and QuickHistoryEntryProcess are in package com.google.refine.process and extend the abstract class com.google.refine.process.Process;
-* Processes are managed by the com.google.refine.process.ProcessManager. An instance of ProcessManager is present in each project. projectInstance.ProcessManager.queueProcess is called by the method Command.performProcessAndRespond which is used in most of the command classes. This method is responsible to queue processes and run them when the current running process have finished.
-* To create a new project there are two ways. One is a “legacy way” and uses the com.google.refine.commands.project.CreateProjectCommand class. The GUI uses instead another command class called com.google.refine.commands.importing.ImportingControllerCommand
+### Faceted browsing
+* Reconciliation bar is relative to all datasets, not only the ones selected by the facets
 * Export is done only with rows currently selected by the facets
 
+### Project creation
+
+* To create a new project there are two ways. One is a “legacy way” and uses the com.google.refine.commands.project.CreateProjectCommand class. The GUI uses instead another command class called com.google.refine.commands.importing.ImportingControllerCommand
+
+### Various
