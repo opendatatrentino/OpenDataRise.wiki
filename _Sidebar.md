@@ -1,7 +1,7 @@
 __OpenDataRise__
   * [[Home]]
   * [[Architecture  | OpenDataRise Architecture]]
-  * [[Starting scripts | StartingScripts]]
+  * [[Starting scripts | StartingScripts]]
 
 __Refine__
   * [[Architecture | Refine Architecture]]
