@@ -1,7 +1,7 @@
 ## Content
 
 * Introduction
-* ... [[Motivation]]
+  * [[Motivation]]
 * ... [[Features]]
 * ... [[Simple Java Example]]
 * ... [[Simple Scala Example]]
