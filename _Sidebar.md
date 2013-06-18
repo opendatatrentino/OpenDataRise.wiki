@@ -1,9 +1,9 @@
 __OpenDataRise__
   * [[Home]]
-  * [[Architecture  | OpenDataRise Architecture]]
+  * [[OpenDataRise Architecture]]
   * [[Starting scripts | StartingScripts]]
 
 __Refine__
-  * [[Architecture | Refine Architecture]]
-  * [[Issues | IssuesThatMightInterestUs]]
+  * [[Refine Architecture]]
   * [[Tech notes | Refine Tech Notes]]
+  * [[Issues | IssuesThatMightInterestUs]]
