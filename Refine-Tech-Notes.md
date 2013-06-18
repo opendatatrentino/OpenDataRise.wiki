@@ -1,13 +1,13 @@
 OpenRefine Technical Notes
 ================
 
-[Possibly useful commands](RefineTechNotes#possibly-useful-commands)
+[Possibly useful commands](Refine Tech Notes#possibly-useful-commands)
 
-[Interesting plugins](RefineTechNotes#interesting-plugins)
+[Interesting plugins](Refine Tech Notes#interesting-plugins)
 
-[OpenRefine Shortcomings](RefineTechNotes#openrefine-shortcomings)
+[OpenRefine Shortcomings](Refine Tech Notes#openrefine-shortcomings)
 
-[XML Import](RefineTechNotes#xml-import)
+[XML Import](Refine Tech Notes#xml-import)
 
 ___
 
@@ -69,8 +69,9 @@ OpenRefine Shortcomings
 todo put affected refine versions
 
 * It's not possible to resize columns
-* creating project from Ricette trentine, column names are misaligned with column bodies
+* creating project from Ricette trentine, column names are misaligned with column bodies (todo check zoom)
 * Tried exporting in various formats a file semantified with Named-entity recognition plugin by FreeYourMetaData and using Zemanta service, in all the exported files links of found named entites were not preserved, they were only strings. RDF tutrle format didn't have anything except prefixes, but I didn't set the skeleton before 
+
 
 ##### Reconciliation
 
