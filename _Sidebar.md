@@ -1,9 +1,9 @@
 ## Content
 
-[[OpenDataRise | Home]]
-  * [[Architectur  | OpenDataRise Architecture]]
+*[[OpenDataRise | Home]]*
+  * [[Architecture  | OpenDataRise Architecture]]
 
-Refine
+*Refine*
   * [[Architecture | Refine Architecture]]
   * [[Issues | IssuesThatMightInterestUs]]
   * [[Tech notes | Refine Tech Notes]]
