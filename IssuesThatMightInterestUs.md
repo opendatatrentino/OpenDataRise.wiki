@@ -1,7 +1,8 @@
-
-2.6 Release (TBD) - First release as OpenRefine - Maintenance release
+2.6 Release 
 -------------------------------------
  
+Still not released. For now it sports:
+
 Features:
 - Issue 467: Provide feedback to user on JVM heap memory usage
 - Issue 524: Shorten name of anonymous JSON nodes in column names
