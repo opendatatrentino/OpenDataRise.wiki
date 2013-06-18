@@ -1,10 +1,9 @@
 
-
-_OpenDataRise_
+__OpenDataRise__
   * [[Home]]
   * [[Architecture  | OpenDataRise Architecture]]
 
-_Refine_
+__Refine__
   * [[Architecture | Refine Architecture]]
   * [[Issues | IssuesThatMightInterestUs]]
   * [[Tech notes | Refine Tech Notes]]
