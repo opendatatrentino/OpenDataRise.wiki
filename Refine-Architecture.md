@@ -18,8 +18,8 @@ _______
 * The servlet com.google.refine.RefineServlet manages the interaction between the client-side of the application (web interface) and the server-side
 * The RefineServlet is not actually a simple servlet because it extends the Butterfly servlet main class (source in src of libraries)
 * Each action performed by the UI corresponds to a specific URL and the URL is mapped to a command
-* The mapping between URL actions and commands is contained into the Map<String, Command> commands into the RefineServlet class. This map is filled by the main\webapp\modules\core\MOD-INF\controller.js  ( where ??  when ??)
-* Each command is a “masquerade” servlet. It is not actually a servlet, it’s a normal class with some methods: doGet, doPost which processes the input from the servlet and write the output directly on HttpResponse
+* The mapping between URL actions and commands is contained into the commands  Map<String, Command> into the RefineServlet class. This map is filled by the main\webapp\modules\core\MOD-INF\controller.js  ( where ??  when ??)
+* Each command is a normal class which looks lik a servlet, without actually being  a servlet. It has some methods: doGet, doPost which processe the input from the servlet and write the output directly in an HttpResponse
 * The RefineServlet passes HttpServletRequest and HttpServletResponse to the respective command methods (doGet for a GET request, doPost for a POST request)
 
 
@@ -28,26 +28,26 @@ _______
 * Multiple tabs of OpenRefine can be opened simultaneously. Each tab can show a different project
 * Each project is opened in a page with an url address indicating the project id, like http://localhost:3333/project?project=1383769503667
 * Running a long operation like reconciling shows a yellow progress message in the upper part of the screen. When many tabs show the same project and an operation is in progress the progress message appears and is updated in both tabs 
-* While a long running operation is in progress, it is still possible to use the UI but operations that modify the project are scheduled and shown as such in the progress message.
+* While a long running operation is in progress, it is still possible to use the UI but operations that modify the project are scheduled and shown as such in the progress message
     * still it is possible to use facets and updates are realtime
 
 #### Processes
 
 * Both LongRunningProcess and QuickHistoryEntryProcess are in package com.google.refine.process and extend the abstract class com.google.refine.process.Process
 * Processes are managed by the com.google.refine.process.ProcessManager. An instance of ProcessManager is present in each project. projectInstance.ProcessManager.queueProcess is called by the method Command.performProcessAndRespond which is used in most of the command classes. This method is responsible to queue processes and run them when the current running process have finished
-* Operations are directly connected with Processes. Operations which requires a long time to be performed are “incapsulated” into LongRunningProcess. I've found only two operations which require LongRunningProcess: ColumnAdditionByFetchingURLsOperation, ReconOperation. ExtendDataOperation (used by Freebase extension)
+* Operations are directly connected with Processes. Operations which requires a long time to be performed are “incapsulated” into a LongRunningProcess. We've found only two operations which require LongRunningProcess: ColumnAdditionByFetchingURLsOperation, ReconOperation. ExtendDataOperation (used by Freebase extension)
 * short operations are executed into QuickHistoryEntryProcess 
 
 ### Commands
 * The basic Command class is the abstract class com.google.refine.commands.Command.  Commands are stateless and use only static methods
 *  There are few methods in class  com.google.refine.commands.Command used to write the Response: performProcessAndRespond, respond (with a string as input and with or without a specific HTTP status code), respondJSON (to write a JSon as output), respondException and respondWithErrorPage
-* The Command abstract class provide a method called getProject which retrieves a project from an HTTPRequest, this method parse the request searching the “project” parameter, parse it as a long and then try to retrieve the project object by calling: ProjectManager.singleton.getProject(id)
-* Each command extends the abstract class com.google.refine.commands.Command and many commands implement their own way to write the response (without using standard ways provided by the com.google.refine.commands.Command abstract class)
-* A lot of commands parse the request and then calls Operation objects. These objects extends the abstract class com.google.refine.model.AbstractOperation
+* The Command abstract class provides a method called getProject which retrieves a project from an HTTPRequest, this method parses the request searching the “project” parameter, parses it as a long and then tries to retrieve the project object by calling: ProjectManager.singleton.getProject(id)
+* Each command extends the abstract class com.google.refine.commands.Command and many commands implement their own way to write the response (without using the standard ways provided by the com.google.refine.commands.Command abstract class)
+* A lot of commands parse the request and then call Operation objects. These operations extends the abstract class com.google.refine.model.AbstractOperation
 
 ### Faceted browsing
-* Reconciliation bar is relative to all datasets, not only the ones selected by the facets
-* Export is done only with rows currently selected by the facets
+* the reconciliation progress bar in the column header is relative to all rows, not only the ones selected by the facets
+* Export is done only with the rows currently selected by the facets
 
 ### Project creation
 
@@ -72,12 +72,11 @@ The mapping between command names to call from URL and command class names and m
 Extensions
 ----------
 
-The operation of create and deploy an extension is well documented on the OpenRefine Wiki both for server-side and client-side extensions.
-An useful read is the description of the Sample Exsention, the extension that should be used as basis for all the other extension. You can find it [here](https://github.com/OpenRefine/OpenRefine/wiki/Sample-Extension) . 
+The operation of creating and deploying an extension is well documented on the OpenRefine Wiki both for server-side and client-side extensions.
+An useful read is the description of the Sample Extension, the extension that should be used as basis for all the other extensions. You can find it [here](https://github.com/OpenRefine/OpenRefine/wiki/Sample-Extension) . 
 
 An important note about extensions is that they could be automatically deployed on Refine but they must be compiled. To create extensions which compile with the Refine project you must create a build.xml inside that with both the "build" and the "clean" Ant target. In addition you have to add your extension on the build.xml which is present in the "extensions" folder.
 
 To understand better how to register a command or an importer or an operation into the controller.js you could see the [this page (server side)](https://github.com/OpenRefine/OpenRefine/wiki/Extension-Points).
 
 Finally a quick look on how to write an extension could be found [here](https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension)
-
