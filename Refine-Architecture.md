@@ -18,8 +18,8 @@ _______
 * The servlet com.google.refine.RefineServlet manages the interaction between the client-side of the application (web interface) and the server-side
 * The RefineServlet is not actually a simple servlet because it extends the Butterfly servlet main class (source in src of libraries)
 * Each action performed by the UI corresponds to a specific URL and the URL is mapped to a command
-* The mapping between URL actions and commands is contained into the commands  Map<String, Command> into the RefineServlet class. This map is filled by the main\webapp\modules\core\MOD-INF\controller.js  ( where ??  when ??)
-* Each command is a normal class which looks lik a servlet, without actually being  a servlet. It has some methods: doGet, doPost which processe the input from the servlet and write the output directly in an HttpResponse
+* The mapping between URL actions and commands is contained into the commands  Map<String, Command> inside the RefineServlet class. This map is filled by the main\webapp\modules\core\MOD-INF\controller.js  ( where ??  when ??)
+* Each command is a normal class which looks like a servlet, without actually being a servlet. It has some methods: doGet, doPost that process the input from the servlet and write the output directly in an HttpResponse
 * The RefineServlet passes HttpServletRequest and HttpServletResponse to the respective command methods (doGet for a GET request, doPost for a POST request)
 
 
@@ -80,3 +80,15 @@ An important note about extensions is that they could be automatically deployed 
 To understand better how to register a command or an importer or an operation into the controller.js you could see the [this page (server side)](https://github.com/OpenRefine/OpenRefine/wiki/Extension-Points).
 
 Finally a quick look on how to write an extension could be found [here](https://github.com/OpenRefine/OpenRefine/wiki/Write-An-Extension)
+
+
+History
+---------------
+
+There is timer Refineservlet for autosaving, todo check better
+
+```
+// timer for periodically saving projects
+static private Timer _timer = new Timer("autosave");
+
+```
