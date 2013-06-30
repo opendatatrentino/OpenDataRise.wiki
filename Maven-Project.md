@@ -1,7 +1,5 @@
-
-* added a couple of pom.xml, one for main project odrapp and one for opendatarise extension odrext
-* removed netbeans projects of Redfine as they were conflicting with pom.xml
-* for now they just allow editing in Netbeans, not building
+Added a couple of pom.xml, one for main project odrapp and one for opendatarise extension odrext. For now they just allow editing in Netbeans, not building. We removed netbeans projects of Redfine as they were conflicting with pom.xml
+ 
 
 couldn't find:
 
