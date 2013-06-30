@@ -1,5 +1,6 @@
 Added a couple of pom.xml, one for main project odrapp and one for opendatarise extension odrext. For now they just allow editing in Netbeans, not building. We removed netbeans projects of OpenRefine as they were conflicting with pom.xml
  
+At present the Maven projects are just a hack. 
 
 couldn't find:
 
