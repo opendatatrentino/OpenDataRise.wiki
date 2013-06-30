@@ -2,7 +2,7 @@ __OpenDataRise__
   * [[Home]]
   * [[Architecture  | OpenDataRise Architecture]]
   * [[Starting scripts | StartingScripts]]
-  * [[Maven Project]]
+  * [[Maven project]]
 
 __Refine__
   * [[Architecture | Refine Architecture]]
