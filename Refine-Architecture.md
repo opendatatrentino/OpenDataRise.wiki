@@ -100,4 +100,4 @@ static private Timer _timer = new Timer("autosave");
 Other
 ----------
 
-[refine tutorial](http://davidhuynh.net/spaces/nicar2011/tutorial.pdf), by François: 
+[Refine tutorial](http://davidhuynh.net/spaces/nicar2011/tutorial.pdf), by François. 
