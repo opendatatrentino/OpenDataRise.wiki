@@ -12,6 +12,8 @@
 
 [Extensions](Refine Architecture#extensions)
 
+[Other](Refine Architecture#other)
+
 _______
 
 ### Servlet
@@ -48,6 +50,7 @@ _______
 ### Faceted browsing
 * the reconciliation progress bar in the column header is relative to all rows, not only the ones selected by the facets
 * Export is done only with the rows currently selected by the facets
+* Facets are updated when other facets change (that is, when the db view is changed), but they are not changed when cels are edited (!)
 
 ### Project creation
 
@@ -92,3 +95,9 @@ There is timer Refineservlet for autosaving, todo check better
 static private Timer _timer = new Timer("autosave");
 
 ```
+
+
+Other
+----------
+
+[refine tutorial](http://davidhuynh.net/spaces/nicar2011/tutorial.pdf), by François: 
