@@ -1,4 +1,6 @@
-__OpenDataRise__
+__OpenDataRise - Users__
+  * [[Introduction | Introduction for users]]
+__OpenDataRise - Developers__
   * [[Home]]
   * [[Architecture  | OpenDataRise Architecture]]
   * [[Starting scripts | StartingScripts]]
