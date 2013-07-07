@@ -7,7 +7,7 @@ __OpenDataRise - Developers__
   * [[Starting scripts | StartingScripts]]
   * [[Maven project]]
 
-__Refine__
+__OpenRefine__
   * [[Architecture | Refine Architecture]]
   * [[Issues | IssuesThatMightInterestUs]]
   * [[Tech notes | Refine Tech Notes]]
