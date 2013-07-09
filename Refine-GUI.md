@@ -49,7 +49,7 @@ Refine.reinitializeProjectData = function(f, fError) {
   );
 };
 
-
+```
 
 ### Action areas
 Action areas are the zones for the labels when importing a project
@@ -64,14 +64,12 @@ Refine.actionAreas.push({
 
 ### Events in Refine.postProcess
 
-Refine function calls are indented
+Asterisks are events, minuses are refine functions
 
 ```
-
-onDone
-   reinitializeProjectData
-   DataTableView.update
-   BrowsingEngine.update
-onFinallyDone
-
+* onDone
+- reinitializeProjectData
+- DataTableView.update
+- BrowsingEngine.update
+* onFinallyDone
 ```
