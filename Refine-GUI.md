@@ -62,3 +62,16 @@ Refine.actionAreas.push({
 });
 ```
 
+### Events in Refine.postProcess
+
+Refine function calls are indented
+
+```
+
+onDone
+   reinitializeProjectData
+   DataTableView.update
+   BrowsingEngine.update
+onFinallyDone
+
+```
