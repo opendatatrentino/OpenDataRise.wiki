@@ -2,6 +2,8 @@ Added a couple of pom.xml, one for main project odrapp and one for opendatarise 
  
 At present the Maven projects are just a hack. 
 
+### Main
+
 couldn't find:
 
 * ant-tools-1.8.0  
@@ -33,3 +35,22 @@ Source code is [here](https://code.google.com/p/lessen/source/browse/#svn%2Ftrun
 
 * serializer.jar, xml-apis.jar and resolver.jar should be dependencies of xercesImpl (which I found)
 	
+
+### Server
+
+the servlet-api-2.5 is for Jetty 6.1.11, I found it in Central:
+
+```
+Manifest-Version: 1.0
+Archiver-Version: Plexus Archiver
+Created-By: 1.5.0_13 (Apple Inc.)
+Built-By: jesse
+Build-Jdk: 1.5.0_13
+implementation-version: 6.1.11
+mode: development
+package: org.mortbay
+```
+
+* jdatapath-alpha2.jar
+    * this one has even a jdatapath.dll !!
+
