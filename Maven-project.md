@@ -4,9 +4,10 @@ At present the Maven projects are just a hack.
 
 couldn't find:
 
-* ant-tools-1.8.0  didn't include it, who need Ant anymore ;-)
+* ant-tools-1.8.0  
 * arithcode-1.1
 * icu4j-4.2.1
+* butterfly-trunk.jar
 * jrdf-0.5.6
 * json-20100208
 * lessen-trunk-r8 is probably  metaweb lessen-1.0 present in Central which I took.
