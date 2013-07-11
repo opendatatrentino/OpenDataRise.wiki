@@ -14,7 +14,7 @@ couldn't find:
 * lessen-trunk-r8 is probably  metaweb lessen-1.0 present in central which I took
 Source code is [here](https://code.google.com/p/lessen/source/browse/#svn%2Ftrunk%2Fsrc%2Fcom%2Fmetaweb%2Flessen%253Fstate%253Dclosed)
 * log4j-1.2.15
-* marc4j
+* marc4j-2.4
 * opencsv-2.4-SNAPSHOT   there is only 2.3 in central
 * poi-3.8-20120326   I took org.apache.poi 3.8
 * poi-ooxml-20120326  I took org.apache.poi 3.8
