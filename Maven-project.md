@@ -50,4 +50,5 @@ Source code is [here](https://code.google.com/p/lessen/source/browse/#svn%2Ftrun
 
 * vicino-1.1   mmm this should be metaweb stuff
 
+* xml-apis.jar and resolver.jar are dependencies of xercesImpl (which I found)
 	
