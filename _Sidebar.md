@@ -6,6 +6,7 @@ __OpenDataRise - Developers__
   * [[Architecture  | OpenDataRise Architecture]]
   * [[Starting scripts | StartingScripts]]
   * [[Maven project]]
+  * [[Testing]]
 
 __OpenRefine__
   * [[Architecture | Refine Architecture]]
