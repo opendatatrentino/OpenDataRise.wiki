@@ -112,7 +112,7 @@ There are
 
 * text
 * boolean
-* number (internally it is a Double)
+* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long.
 * date (internally a Java Date, but Calendar is also supported)
 
 
