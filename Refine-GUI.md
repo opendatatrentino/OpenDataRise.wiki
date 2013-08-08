@@ -66,6 +66,8 @@ Refine.actionAreas.push({
 
 Asterisks are events, minuses are refine functions
 
+there are also: onPending, onError 
+
 ```
 * onDone
 - reinitializeProjectData
@@ -73,3 +75,5 @@ Asterisks are events, minuses are refine functions
 - BrowsingEngine.update
 * onFinallyDone
 ```
+
+when history changes everything gets updated

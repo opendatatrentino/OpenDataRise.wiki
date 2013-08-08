@@ -52,6 +52,22 @@ _______
 * Export is done only with the rows currently selected by the facets
 * Facets are updated when other facets change (that is, when the db view is changed), but they are not changed when cels are edited (!)
 
+#### Precomputes
+
+They are set in:
+
+|Where                          |   key                                     |
+|-------------------------------|-------------------------------------------|
+|ScatterPlotFacet               |   numeric-bin:                            |
+|TimeRangeFacet                 |   time-bin:row-based:, time-bin:row-based:|
+|GetColumnsInfoCommand.java     |   numeric-bin:                            |
+|expr\functions\FacetCount.java |   nominal-bin:                            |
+
+Many references to precompute stuff are in Column.java
+
+CellChange, MassCellChange, ReconChange all call column.clearPrecomputes(); in apply(...) and revert(...) methods. Calls in MassCellChange, ReconChange are synchronized, while calls in CellChange are not. 
+
+
 ### Project creation
 
 * To create a new project there are two ways. One is a “legacy way” and uses the com.google.refine.commands.project.CreateProjectCommand class. The GUI uses instead another command class called com.google.refine.commands.importing.ImportingControllerCommand
