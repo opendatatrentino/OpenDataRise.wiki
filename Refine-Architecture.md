@@ -12,6 +12,10 @@
 
 [Extensions](Refine Architecture#extensions)
 
+[Logging](Refine Architecture#logging)
+
+[Data types](Refine Architecture#data-types)
+
 [Other](Refine Architecture#other)
 
 _______
@@ -111,6 +115,21 @@ There is timer Refineservlet for autosaving, todo check better
 static private Timer _timer = new Timer("autosave");
 
 ```
+
+Logging
+---------------
+
+There are 2 log4j.properties files in _main_ and _server_ _src_. During build they are copied to _classes_ folder. If I remove the file in server Refine doesn't complete initiliaziation, while if I remove only the file in main Refine runs fine (but it doesn't build). Probably the file in main is not even loaded at runtime. 
+
+Data types
+----------------
+
+There are 
+
+* text
+* boolean
+* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long.
+* date (internally a Java Date, but Calendar is also supported)
 
 
 Other
