@@ -9,7 +9,7 @@ Project build is mavenized and can be easily run and debugged with maven. It rem
 * java part of rdf extension is integrated into core
 
 ### Run/debug
-* To run the project, a run and debug maven profile were created in the server project, plus a Netbeans nbactions.xml to bind netbeans run and debug to activate the profiles.
+To run the project, a run and debug maven profile were created in the server project, plus a Netbeans nbactions.xml to bind netbeans run and debug to activate the profiles. Project can only be run with maven for now, as it used to find the classpath given the dependencies .
 
 
 
