@@ -12,7 +12,7 @@ _______________________________________________
 
 ### Run/debug
 
-Project can only be run with maven for now, as it used to find the classpath given the dependencies.
+Project can only be run with maven >= 3 for now, as it used to find the classpath given the dependencies. You also need a JDK >= 1.6 (either OpenJDK or Oracle JDK).
 
 To run the project, a _runDesktop_, a _debug_ and a _runServer_ maven profiles were created in the server project, plus a Netbeans _nbactions.xml_ to bind netbeans run and debug to activate the profiles. To run the project:
 
