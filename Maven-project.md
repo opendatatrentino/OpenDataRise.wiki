@@ -7,12 +7,55 @@ Project build is mavenized and can be easily run and debugged with maven. It rem
 * lib folders must not contain jars for now, and anyway their content is gitignored. In the future we will build dependencies inside them
 * Couldn't find a way to run the project from root pom, to this end the project in server folder must be used.
 * java part of rdf extension is integrated into core
+* code has source compatible with Java 1.6 and targets Java 1.6 JRE
 
 ### Run/debug
-To run the project, a run and debug maven profile were created in the server project, plus a Netbeans nbactions.xml to bind netbeans run and debug to activate the profiles. Project can only be run with maven for now, as it used to find the classpath given the dependencies .
 
+Project can only be run with maven for now, as it used to find the classpath given the dependencies.
 
+To run the project, a _runDesktop_, a _debug_ and a _runServer_ maven profiles were created in the server project, plus a Netbeans _nbactions.xml_ to bind netbeans run and debug to activate the profiles. To run the project:
 
+1) Clone it in your computer:
+
+```
+
+git clone https://github.com/opendatatrentino/OpenDataRise.git
+
+```
+
+2) Build it: 
+
+```
+
+cd OpenDataRise
+mvn clean install 
+
+```
+
+3) Run it (desktop mode): 
+
+```
+
+cd server
+mvn -PrunDesktop validate
+
+```
+
+use -PrunServer for servermode or -Pdebug for debug mode
+
+Alternatively, in Netbeans you can open the project in the _server_ folder and either run it (hit F6) or debug it (hit Ctrl F5)
+  
+### Deploy
+
+For now deploying is manual. Before deploying, you might run 
+
+```
+mvn animal-sniffer:check 
+```
+
+to ensure code is using only Java APIs <= 1.6 
+
+ 
 ### Dependencies
 #### Main
 
@@ -53,4 +96,3 @@ package: org.mortbay
 
 * jdatapath-alpha2.jar
     * this one has even a jdatapath.dll !!
-
