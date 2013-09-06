@@ -1,7 +1,7 @@
 Starting Scripts
 ================
 
-NOTE: Now that we have a [Maven build system](Maven-project) this information is outdated and kept here only for reference purposes. In order to run the project please read the [Maven build system](Maven-project) page. 
+##NOTE: Now that we have a [Maven build system](Maven-project) this information is outdated and kept here only for reference purposes. In order to run the project please read the [Maven build system](Maven-project) page. 
 
 [Introduction](StartingScripts#introduction)
 
