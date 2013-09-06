@@ -1,5 +1,14 @@
 Project build is mavenized and can be easily run and debugged with maven. It remains to assemble dependencies in lib folders.
 
+[Run/debug](Maven build system#rundebug)
+
+[Deploy](Maven build system#deploy)
+
+[Project structure](Maven build system#project-structure)
+
+[Dependencies](Maven build system#dependencies)
+
+_______________________________________________
 
 ### Run/debug
 
