@@ -1,13 +1,5 @@
 Project build is mavenized and can be easily run and debugged with maven. It remains to assemble dependencies in lib folders.
 
-* folder structure is kept as for the original ant build. So directory 'build' is used as target
-* root pom is of packaging 'pom' and it is split into main, server and extensions modules 
-* Each extension has its own pom
-* main and server folders have local repo folders for jars not found in maven central. Their groupid is org.openrefine.de
-* lib folders must not contain jars for now, and anyway their content is gitignored. In the future we will build dependencies inside them
-* Couldn't find a way to run the project from root pom, to this end the project in server folder must be used.
-* java part of rdf extension is integrated into core
-* code has source compatible with Java 1.6 and targets Java 1.6 JRE
 
 ### Run/debug
 
@@ -55,8 +47,20 @@ mvn animal-sniffer:check
 
 to ensure code is using only Java APIs <= 1.6 
 
- 
+### Project structure 
+
+* folder structure is kept as for the original ant build. So directory 'build' is used as target
+* root pom is of packaging 'pom' and it is split into _main_, _server_ and _extensions_ modules 
+* Each extension has its own pom
+* main and server folders have local repo folders for jars not found in maven central. Their groupid is org.openrefine.opendata.deps
+* lib folders must not contain jars for now, and anyway their content is gitignored. In the future we will build dependencies inside them
+* Couldn't find a way to run the project from root pom, to this end the project in _server_ folder must be used.
+* java part of rdf extension is integrated into core, but javascript part remains in extensions/rdf-extension folder
+* code has source compatible with Java 1.6 and targets Java 1.6 JRE
+* the core (which resides in _main_ folder) is customized with OpenDataRise changes. Nonetheless, OpenDataRise specific javascript and java tests are held in extensions/odrext, in the hope OpenDataRise will become just an extension of Refine. 
+
 ### Dependencies
+
 #### Main
 
 couldn't find:
