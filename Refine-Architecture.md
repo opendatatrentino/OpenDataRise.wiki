@@ -6,6 +6,7 @@
 
 [Commands](Refine Architecture#commands)
 
+
 [Faceted browsing](Refine Architecture#faceted-browsing)
 
 [Project creation](Refine Architecture#project-creation)
@@ -15,6 +16,8 @@
 [Logging](Refine Architecture#logging)
 
 [Data types](Refine Architecture#data-types)
+
+[Data model](Refine Architecture#data-model)
 
 [Other](Refine Architecture#other)
 
@@ -130,6 +133,21 @@ There are
 * boolean
 * number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long.
 * date (internally a Java Date, but Calendar is also supported)
+
+Data model
+--------------------
+
+* Cells are contained in _Project.rows_, which is a _public final List<Row>_ . It's actually an _ArrayList<Row>_
+* Each _Row_ contains a _public final List<Cell> cells_ field. It's actually an _ArrayList<Cell>_
+* Cells are never removed, just set to null. Note cells themselves are set to null, not the value they contain. 
+* Column headers are stored in the ColumnModel. When a column is deleted, usually the header is deleted first and then corresponding cells in the column are set to _null_. In some tests column headers are not created at all.
+
+### Column Groups
+From [the mailing list](https://groups.google.com/forum/#!topic/openrefine/Puezvtlx_90), Tom morris answers: 
+
+>The structured column groups that are created during a JSON or XML import aren't really used for anything other than visual decoration and they're pretty fragile.  Pretty much any type of column operation will cause them to disappear.
+
+Jeez...
 
 
 Other
