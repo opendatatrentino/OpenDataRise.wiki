@@ -139,7 +139,13 @@ Data model
 
 * Cells are contained in _Project.rows_, which is a _public final List<Row>_ . It's actually an _ArrayList<Row>_
 * Each _Row_ contains a _public final List<Cell> cells_ field. It's actually an _ArrayList<Cell>_
-* Cells _may_ be set to null, as there is a "store blank cells as nulls" import option. Cells are never removed, just set to null. Note cells themselves are set to null, not the value they contain. 
+
+#### nulls
+
+Refine has some problem with null cells, see [this issue](https://github.com/OpenRefine/OpenRefine/issues/820).
+
+* Cells _may_ be set to null, as there is a "store blank cells as nulls" import option. Cells are never removed, just 
+set to null. Note cells themselves are set to null, not the value they contain. 
 * Column headers are stored in the ColumnModel. When a column is deleted, usually the header is deleted first and then corresponding cells in the column are set to _null_. In some tests column headers are not created at all.
 
 ### Column Groups
