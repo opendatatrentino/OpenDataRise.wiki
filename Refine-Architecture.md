@@ -148,7 +148,13 @@ Refine has some problem with null cells, see [this issue](https://github.com/Ope
 set to null. Note cells themselves are set to null, not the value they contain. 
 * Column headers are stored in the ColumnModel. When a column is deleted, usually the header is deleted first and then corresponding cells in the column are set to _null_. In some tests column headers are not created at all.
 
-### Column Groups
+#### Columns
+
+* Column names in Refine must be unique
+* Refine has originalName field to keep track of original CSV name. If there are 2 columns with the same name (say foo) in the input dataset they get renamed  foo and foo2.
+
+#### Column Groups
+
 From [the mailing list](https://groups.google.com/forum/#!topic/openrefine/Puezvtlx_90), Tom morris answers: 
 
 >The structured column groups that are created during a JSON or XML import aren't really used for anything other than visual decoration and they're pretty fragile.  Pretty much any type of column operation will cause them to disappear.
