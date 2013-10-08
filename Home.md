@@ -1,3 +1,7 @@
 Welcome to the OpenDataRise wiki!
 
-The project is still in a planning stage, so for now you might find some information in the [README](https://github.com/opendatatrentino/OpenDataRise) page or in the right sidebar
+<p align="center">
+  <img alt="Ogmolab title" src="https://raw.github.com/DavidLeoni/ogmolab/master/web/images/ogmolab-main.png"/>
+</p>
+
+The project is in developing stage. We are implementing features listed in the [Mockups document](). For further information see [README](https://github.com/opendatatrentino/OpenDataRise) page or links in the right sidebar.
