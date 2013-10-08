@@ -1,1 +1,1 @@
-The project is still in a planning stage, so for now you might find some information in the [[Wiki Home | Home]]
+The project is still in developing stage, so for now you can only find information for developers in the [[Wiki Home | Home]]
