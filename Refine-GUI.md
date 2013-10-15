@@ -6,7 +6,7 @@ remember about the bundle = false I set in core controller.js
 
 ### Project metadata
 
-we have a thing called theProject variable
+theProject variable holds everything about the project.
 
 theProject.id : number
 theProject.overlayModels = todo
