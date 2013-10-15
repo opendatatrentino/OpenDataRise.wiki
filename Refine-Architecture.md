@@ -143,9 +143,9 @@ Data model
 #### nulls
 
 * Cells themselves can be set to null, not the value they contain. Cells _may_ be set to null 
-** during CSV import by checking "store blank cells as nulls" option for CSV
-** during XML import because they are supposed to belong to the same node group. If we have a null cell, the user should suppose its value is the same of the first cell above which contains a non-null value. But this is just a visual aid, because this does not influence the way Refine deals with data. For Refine nulls are just nulls except when passing to the [record model](#record-model)
-** by clicking Edit cells -> Common transformations -> Blank out cells.    
+    * during CSV import by checking "store blank cells as nulls" option for CSV
+    * during XML import because they are supposed to belong to the same node group. If we have a null cell, the user should suppose its value is the same of the first cell above which contains a non-null value. But this is just a visual aid, because this does not influence the way Refine deals with data. For Refine nulls are just nulls except when passing to the [record model](https://github.com/opendatatrentino/OpenDataRise/wiki/Refine%20Architecture#wiki-record-model)
+    * by clicking Edit cells -> Common transformations -> Blank out cells.    
 
 * Column headers are stored in the ColumnModel. When a column is deleted, usually the header is deleted first and then corresponding cells in the column are set to _null_. In some tests column headers are not created at all. Cells are never actually removed, just set to null.
 
