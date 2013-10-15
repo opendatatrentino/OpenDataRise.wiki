@@ -6,11 +6,11 @@ remember about the bundle = false I set in core controller.js
 
 ### Project metadata
 
-theProject variable holds everything about the project.
+_theProject_ variable holds everything about the project.
 
-theProject.id : number
-theProject.overlayModels = todo
-metadata.customMetadata = Created by java, never used in the program
+_theProject.id_ : number
+_theProject.overlayModels_ = todo
+_metadata.customMetadata_ = Created by java, never used in the program
 
 from [here](https://github.com/OpenRefine/OpenRefine/wiki/Server-Side-Architecture#changes-history-processes-and-operations) 
 > Changes to a project's metadata (e.g., name) are not tracked. Only changes to the project's data are tracked. 
