@@ -142,11 +142,14 @@ Data model
 
 #### nulls
 
-Refine has some problem with null cells, see [this issue](https://github.com/OpenRefine/OpenRefine/issues/820).
+* Cells themselves can be set to null, not the value they contain. Cells _may_ be set to null 
+** during CSV import by checking "store blank cells as nulls" option for CSV
+** during XML import because they are supposed to belong to the same node group. If we have a null cell, the user should suppose its value is the same of the first cell above which contains a non-null value. But this is just a visual aid, because this does not influence the way Refine deals with data. For Refine nulls are just nulls except when passing to the [record model](#record-model)
+** by clicking Edit cells -> Common transformations -> Blank out cells.    
 
-* Cells _may_ be set to null, as there is a "store blank cells as nulls" import option. Cells are never removed, just 
-set to null. Note cells themselves are set to null, not the value they contain. 
-* Column headers are stored in the ColumnModel. When a column is deleted, usually the header is deleted first and then corresponding cells in the column are set to _null_. In some tests column headers are not created at all.
+* Column headers are stored in the ColumnModel. When a column is deleted, usually the header is deleted first and then corresponding cells in the column are set to _null_. In some tests column headers are not created at all. Cells are never actually removed, just set to null.
+
+There are some problems related to null cells, see [this issue](https://github.com/OpenRefine/OpenRefine/issues/820).
 
 #### Columns
 
@@ -161,8 +164,9 @@ From [the mailing list](https://groups.google.com/forum/#!topic/openrefine/Puezv
 
 Jeez...
 
+#### Record model
+
+There are two views of data, the row model and the record model. [Record model](http://googlerefine.blogspot.it/2012/03/difference-between-record-and-row.html) takes rows that have a null value in the first column and visually make them share the same id of the first row that has a value different than null. Exporting does not fill null values with upper rows values, though.
 
 Other
 ----------
-
-[Refine tutorial](http://davidhuynh.net/spaces/nicar2011/tutorial.pdf), by François. 
