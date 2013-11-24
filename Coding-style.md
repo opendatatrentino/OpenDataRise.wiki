@@ -60,7 +60,7 @@ Not-so-clean code is marked with
 
 #### odr Data
 
-Java requires writing tons of useless getters and setters. Project Lombok with @Data annotations allows avoiding all such boilerplate, so you can write just the field names and have Java compiler generate the getters and setters. Seems black magic, but it is pure Java and doesn't require a custom compiler. Still, Lombok is quite experimental and [can break refactoring](https://code.google.com/p/projectlombok/issues/detail?id=451) in IDEs such as Netbeans 7.4, so for now we only mark in the code @Data candidate classes with simple comments as
+Java requires writing tons of useless getters and setters. [Project Lombok](http://projectlombok.org/index.html) with @Data annotations allows avoiding all such boilerplate, so you can write just the field names and have Java compiler generate the getters and setters. Seems black magic, but it is pure Java and doesn't require a custom compiler. Still, Lombok is quite experimental and [can break refactoring](https://code.google.com/p/projectlombok/issues/detail?id=451) in IDEs such as Netbeans 7.4, so for now we only mark in the code @Data candidate classes with simple comments as
 
 ```
 
