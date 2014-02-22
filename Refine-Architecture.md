@@ -129,9 +129,9 @@ Data types
 
 There are 
 
-* text
-* boolean
-* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long.
+* text - internally a String
+* boolean - internally a Boolean
+* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long. In Cell.write Double and Float are recognized and serialized with a toString()
 * date (internally a Java Date, but Calendar is also supported)
 
 Data model
