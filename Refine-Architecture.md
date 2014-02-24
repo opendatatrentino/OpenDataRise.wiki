@@ -127,12 +127,13 @@ There are 2 log4j.properties files in _main_ and _server_ _src_. During build th
 Data types
 ----------------
 
-There are 
-
+According to class [ExpressionUtils](https://github.com/opendatatrentino/OpenDataRise/blob/master/main/src/com/google/refine/expr/ExpressionUtils.java), there are 
+* null - in Refine null is equivalent to "", which is bad. See https://github.com/OpenRefine/OpenRefine/issues/820
 * text - internally a String
 * boolean - internally a Boolean
-* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long. In Cell.write Double and Float are written with the normal JSONwriter and serialized with a toString() whn they are NaN or infinite
+* number - generally a Double. According to the function ExpressionUtils.isStorable, any descendant of Number can be put in a Cell. Mostly you will find Double and Long, I.e. Function subclasses like Round can return Long in _call_ method. In Cell.write Double and Float are written with the normal JSONwriter and serialized with a toString() whn they are NaN or infinite
 * date - internally a Date, but Calendar is also supported
+* array - in Refine you cannot store an array in a cell, yet functions can return arrays. If arrays are put in a cell an error can be optionally displayed. Notice by default on error cell is not changed and you see the previous value.
 
 Data model
 --------------------
