@@ -131,8 +131,8 @@ There are
 
 * text - internally a String
 * boolean - internally a Boolean
-* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long. In Cell.write Double and Float are recognized and serialized with a toString()
-* date (internally a Java Date, but Calendar is also supported)
+* number - generally, it is a Double BUT in Cell.loadStreaming if there is a long in the json it stores it as Long. In Cell.write Double and Float are written with the normal JSONwriter and serialized with a toString() whn they are NaN or infinite
+* date - internally a Date, but Calendar is also supported
 
 Data model
 --------------------
