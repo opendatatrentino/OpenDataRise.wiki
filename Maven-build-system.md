@@ -1,4 +1,4 @@
-Project build is mavenized and can be easily run and debugged with maven. It remains to assemble dependencies in lib folders/make a deployable WAR.
+Project build is mavenized and can be easily run and debugged with maven. Netbeans editor is fully supported. Apparently Eclipse has some issue recognizing paths, because of Refine custom folder structure.
 
 [Run/debug](Maven build system#rundebug)
 
@@ -7,6 +7,8 @@ Project build is mavenized and can be easily run and debugged with maven. It rem
 [Project structure](Maven build system#project-structure)
 
 [Dependencies](Maven build system#dependencies)
+
+[Todo](Maven build system#todo)
 
 _______________________________________________
 
@@ -24,7 +26,42 @@ git clone https://github.com/opendatatrentino/OpenDataRise.git
 
 ```
 
-2) Build it: 
+2) Code is divided in 3 big modules: Refine main module in /main, Refine server in /server, and Open Data Rise extension in /extensions/odrext. For now code that should stay in odrext is hold in main module (/main) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87)
+
+Your Maven  USER-DIR/.m2/settings.xml folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of CKANALYZE-WEB-URL) you can check the private [OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
+
+```
+<servers>
+    <server>    
+      <id>sweb-ssh</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>         
+    <server>    
+       <id>sweb-snapshots</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>   
+    <server>    
+      <id>sweb-internal</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>   
+</servers>
+<profiles>
+ 	<profile>
+ 	 	<activation>
+	 		<activeByDefault>true</activeByDefault>
+	 	</activation>	 
+        	 <properties>
+	 		<odr.testCatalog> http://dati.trentino.it</odr.testCatalog>
+	 		<odr.ckanalyze> CKANALYZE-WEB-URL </odr.ckanalyze>
+	 	</properties>	
+ 	</profile>
+<profiles>
+```
+
+To build everything (tests are skipped during build in Netbeans): 
 
 ```
 
@@ -33,8 +70,29 @@ mvn clean install
 
 ```
 
+3) Test it:
 
-3) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
+Tests are in extensions/odrext/tests/server. They are divided in regular tests and integration tests which ends with "ITCase.java".
+
+The used testing framework is TestNG, which is fully compatible with Maven. To run regular tests:
+
+```
+
+mvn test
+
+```
+
+Integration tests are run with 
+
+```
+
+mvn integration-test
+
+```
+
+or by right clicking on Odr extension module-> Custom-> Odr integration test
+
+4) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
 
 To run it in debug mode (it will use mock services serverside thought for impianti di risalita csv)
 
@@ -121,3 +179,8 @@ package: org.mortbay
 
 * jdatapath-alpha2.jar
     * this one has even a jdatapath.dll !!
+
+
+### Todo 
+
+Assemble dependencies in lib folders and make a deployable WAR
