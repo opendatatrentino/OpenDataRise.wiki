@@ -26,9 +26,9 @@ git clone https://github.com/opendatatrentino/OpenDataRise.git
 
 ```
 
-2) Code is divided in 3 big modules: Refine main module in /main, Refine server in /server, and Open Data Rise extension in /extensions/odrext. For now code that should stay in odrext is hold in main module (/main) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87)
+2) Code is divided in 3 big modules: Refine main module in _/main_, Refine server in _/server_, and Open Data Rise extension in _/extensions/odrext_. For now code that should stay in _odrext_ is hold in _main_ module (_/main_) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87).
 
-Your Maven  USER-DIR/.m2/settings.xml folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of CKANALYZE-WEB-URL) you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
+Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of _CKANALYZE-WEB-URL_) you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
 
 ```
 <servers>
@@ -72,7 +72,7 @@ mvn clean install
 
 3) Test it:
 
-Tests are in extensions/odrext/tests/server. They are divided in regular tests and integration tests which ends with "ITCase.java".
+Tests are in _extensions/odrext/tests/server_. They are divided in regular tests and integration tests which ends with "ITCase.java".
 
 The used testing framework is TestNG, which is fully compatible with Maven. To run regular tests:
 
@@ -90,7 +90,7 @@ mvn integration-test
 
 ```
 
-or by right clicking on Odr extension module-> Custom-> Odr integration test
+or by right clicking on Odr extension _module-> Custom-> Odr integration test_
 
 4) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
 
@@ -112,9 +112,9 @@ mvn -Pdebug -PdebugIntegration validate
 
 ```
  
-for other modes use respectively -PrunDesktop, -PrunServer, -PrunDemoServer
+for other modes use respectively _-PrunDesktop_, _-PrunServer_, _-PrunDemoServer_
 
-Alternatively, in Netbeans you can open the project in the _server_ folder and either run it for desktop mode (hit F6) or debug it (hit Ctrl F5). For other running modalities, right click on Server module, select Custom and then choose one of the following: "Run in server mode", "Run in demo server mode" or "Debug integration"
+Alternatively, in Netbeans you can open the project in the _/server_ folder and either run it for desktop mode (hit F6) or debug it (hit Ctrl F5). For other running modalities, right click on Server module, select Custom and then choose one of the following: _Run in server mode_, _Run in demo server mode_ or _Debug integration_
   
 ### Deploy
 
