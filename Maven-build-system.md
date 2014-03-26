@@ -28,7 +28,7 @@ git clone https://github.com/opendatatrentino/OpenDataRise.git
 
 2) Code is divided in 3 big modules: Refine main module in /main, Refine server in /server, and Open Data Rise extension in /extensions/odrext. For now code that should stay in odrext is hold in main module (/main) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87)
 
-Your Maven  USER-DIR/.m2/settings.xml folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of CKANALYZE-WEB-URL) you can check the private [OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
+Your Maven  USER-DIR/.m2/settings.xml folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of CKANALYZE-WEB-URL) you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
 
 ```
 <servers>
