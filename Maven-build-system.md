@@ -1,4 +1,4 @@
-Project build is mavenized and can be easily run and debugged with maven. It remains to assemble dependencies in lib folders.
+Project build is mavenized and can be easily run and debugged with maven. It remains to assemble dependencies in lib folders/make a deployable WAR.
 
 [Run/debug](Maven build system#rundebug)
 
@@ -33,18 +33,30 @@ mvn clean install
 
 ```
 
-3) Run it (desktop mode): 
+
+3) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
+
+To run it in debug mode (it will use mock services serverside thought for impianti di risalita csv)
 
 ```
 
 cd server
-mvn -PrunDesktop validate
+mvn -Pdebug validate
 
 ```
 
-use -PrunServer for servermode or -Pdebug for debug mode
+To run it in debug integration mode (with real disi services):
 
-Alternatively, in Netbeans you can open the project in the _server_ folder and either run it (hit F6) or debug it (hit Ctrl F5)
+```
+
+cd server
+mvn -Pdebug -PdebugIntegration validate
+
+```
+ 
+for other modes use respectively -PrunDesktop, -PrunServer, -PrunDemoServer
+
+Alternatively, in Netbeans you can open the project in the _server_ folder and either run it for desktop mode (hit F6) or debug it (hit Ctrl F5). For other running modalities, right click on Server module, select Custom and then choose one of the following: "Run in server mode", "Run in demo server mode" or "Debug integration"
   
 ### Deploy
 
