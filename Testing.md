@@ -1,4 +1,4 @@
-[Testing the UI](Testing#testing-the-server)
+[Testing the server](Testing#testing-the-server)
 
 [Testing the UI](Testing#testing-the-ui)
 
