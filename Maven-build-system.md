@@ -81,25 +81,7 @@ mvn clean install
 
 3) Test it:
 
-Tests are in _extensions/odrext/tests/server_. They are divided in regular tests and integration tests which end with "ITCase.java".
-
-Tests are written with the TestNG testing framework, which is fully compatible with Maven. To run regular tests:
-
-```
-
-mvn test
-
-```
-
-Integration tests are run with 
-
-```
-
-mvn integration-test
-
-```
-
-or in Netbeans by right clicking on Odr extension _module-> Custom-> Odr integration test_
+See [[Testing page| Testing]]
 
 4) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
 
