@@ -66,7 +66,7 @@ Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in 
 ```
 
 2.2) add conf folder:
-Ask David or Ivan to give you the 'conf' folder and add both to _/extensions/odrext/_ and to _/server_ folder. 
+Ask David or Ivan to give you the 'conf' folder and add it both to _/extensions/odrext/_ and to _/server_ folder. 
 
 2.3) build everything:
 
