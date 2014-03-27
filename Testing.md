@@ -1,3 +1,11 @@
+[Datasets](Testing#datasets)
+
+[Testing the UI](Testing#testing-the-ui)
+
+
+
+### Datasets
+
 For testing we will concentrate on the following datasets:
 
 
@@ -11,4 +19,15 @@ For testing we will concentrate on the following datasets:
 [Organizzazioni certificate family audit](http://dati.trentino.it/dataset/organizzazioni-certificate-family-audit)
 
 Has many column types, including geographical coordinates
+
+### Testing the UI
+
+To quickly reach a step for _Impianti di risalita_ dataset, while in _debug_ mode (not debug integration mode!) type in javascript console: 
+
+```
+Odr.debug.reachImpiantiDiRisalitaStep(X)
+```
+putting a number from 2 to 7 for X.
+
+Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
 
