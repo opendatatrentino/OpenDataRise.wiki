@@ -72,9 +72,9 @@ mvn clean install
 
 3) Test it:
 
-Tests are in _extensions/odrext/tests/server_. They are divided in regular tests and integration tests which ends with "ITCase.java".
+Tests are in _extensions/odrext/tests/server_. They are divided in regular tests and integration tests which end with "ITCase.java".
 
-The used testing framework is TestNG, which is fully compatible with Maven. To run regular tests:
+Tests are written with the TestNG testing framework, which is fully compatible with Maven. To run regular tests:
 
 ```
 
