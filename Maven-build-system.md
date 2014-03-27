@@ -21,8 +21,11 @@ To run the project, a _runDesktop_, a _debug_ and a _runServer_ maven profiles w
 1) Clone it in your computer:
 
 ```
-
+public one:
 git clone https://github.com/opendatatrentino/OpenDataRise.git
+
+private one:
+git clone https://github.com/trentorise/podr.git
 
 ```
 
