@@ -1,6 +1,31 @@
+[Testing the UI](Testing#testing-the-server)
+
 [Testing the UI](Testing#testing-the-ui)
 
 [Datasets](Testing#datasets)
+
+### Testing the server
+
+Tests are in _extensions/odrext/tests/server_. They are divided in regular tests and integration tests which end with "ITCase.java".
+
+Tests are written with the TestNG testing framework, which is fully compatible with Maven. To run regular tests:
+
+```
+
+mvn test
+
+```
+
+Integration tests are run with 
+
+```
+
+mvn integration-test
+
+```
+
+or in Netbeans by right clicking on Odr extension _module-> Custom-> Odr integration test_
+
 
 ### Testing the UI
 
