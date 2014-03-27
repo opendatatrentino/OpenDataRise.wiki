@@ -26,7 +26,11 @@ git clone https://github.com/opendatatrentino/OpenDataRise.git
 
 ```
 
-2) Code is divided in 3 big modules: Refine main module in _/main_, Refine server in _/server_, and Open Data Rise extension in _/extensions/odrext_. For now code that should stay in _odrext_ is hold in _main_ module (_/main_) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87).
+2) Configure and build
+
+Code is divided in 3 big modules: Refine main module in _/main_, Refine server in _/server_, and Open Data Rise extension in _/extensions/odrext_. For now code that should stay in _odrext_ is hold in _main_ module (_/main_) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87).
+
+2.1) Set Maven settings.xml properties: 
 
 Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of _CKANALYZE-WEB-URL_) you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
 
@@ -61,6 +65,11 @@ Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in 
 <profiles>
 ```
 
+2.2) add conf folder:
+Ask David or Ivan to give you the 'conf' folder and add both to _/extensions/odrext/_ and to _/server_ folder. 
+
+2.3) build everything:
+
 To build everything (tests are skipped during build in Netbeans): 
 
 ```
@@ -90,7 +99,7 @@ mvn integration-test
 
 ```
 
-or by right clicking on Odr extension _module-> Custom-> Odr integration test_
+or in Netbeans by right clicking on Odr extension _module-> Custom-> Odr integration test_
 
 4) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
 
