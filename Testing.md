@@ -32,7 +32,7 @@ or in Netbeans by right clicking on Odr extension _module-> Custom-> Odr integra
 To quickly reach a step for _Impianti di risalita_ dataset, run server in _debug_ mode (not _debug integration_ mode!) and type in javascript console: 
 
 ```
-Odr.debug.reachImpiantiRisalitaStep(X)
+Odr.debug.reachImpiantiDiRisalitaStep(X)
 ```
 putting a number from 2 to 7 for X.
 
