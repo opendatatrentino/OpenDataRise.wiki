@@ -1,4 +1,4 @@
-Project build is mavenized and can be easily run and debugged with maven. It remains to assemble dependencies in lib folders.
+Project build is mavenized and can be easily run and debugged with maven. Netbeans editor is fully supported. Apparently Eclipse has some issue recognizing paths, because of Refine custom folder structure.
 
 [Run/debug](Maven build system#rundebug)
 
@@ -7,6 +7,8 @@ Project build is mavenized and can be easily run and debugged with maven. It rem
 [Project structure](Maven build system#project-structure)
 
 [Dependencies](Maven build system#dependencies)
+
+[Todo](Maven build system#todo)
 
 _______________________________________________
 
@@ -19,12 +21,59 @@ To run the project, a _runDesktop_, a _debug_ and a _runServer_ maven profiles w
 1) Clone it in your computer:
 
 ```
-
+public one:
 git clone https://github.com/opendatatrentino/OpenDataRise.git
+
+private one:
+git clone https://github.com/trentorise/podr.git
 
 ```
 
-2) Build it: 
+2) Configure and build
+
+Code is divided in 3 big modules: Refine main module in _/main_, Refine server in _/server_, and Open Data Rise extension in _/extensions/odrext_. For now code that should stay in _odrext_ is hold in _main_ module (_/main_) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87).
+
+2.1) Set Maven settings.xml properties: 
+
+Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of _CKANALYZE-WEB-URL_) you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
+
+```
+<servers>
+    <server>    
+      <id>sweb-ssh</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>         
+    <server>    
+       <id>sweb-snapshots</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>   
+    <server>    
+      <id>sweb-internal</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>   
+</servers>
+<profiles>
+ 	<profile>
+ 	 	<activation>
+	 		<activeByDefault>true</activeByDefault>
+	 	</activation>	 
+        	 <properties>
+	 		<odr.testCatalog> http://dati.trentino.it</odr.testCatalog>
+	 		<odr.ckanalyze> CKANALYZE-WEB-URL </odr.ckanalyze>
+	 	</properties>	
+ 	</profile>
+<profiles>
+```
+
+2.2) add conf folder:
+Ask David or Ivan to give you the 'conf' folder and add it both to _/extensions/odrext/_ and to _/server_ folder. 
+
+2.3) build everything:
+
+To build everything (tests are skipped during build in Netbeans): 
 
 ```
 
@@ -33,18 +82,33 @@ mvn clean install
 
 ```
 
-3) Run it (desktop mode): 
+3) Test it:
+
+See [[Testing page| Testing]]
+
+4) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
+
+To run it in debug mode (it will use mock services serverside thought for impianti di risalita csv)
 
 ```
 
 cd server
-mvn -PrunDesktop validate
+mvn -Pdebug validate
 
 ```
 
-use -PrunServer for servermode or -Pdebug for debug mode
+To run it in debug integration mode (with real disi services):
 
-Alternatively, in Netbeans you can open the project in the _server_ folder and either run it (hit F6) or debug it (hit Ctrl F5)
+```
+
+cd server
+mvn -Pdebug -PdebugIntegration validate
+
+```
+ 
+for other modes use respectively _-PrunDesktop_, _-PrunServer_, _-PrunDemoServer_
+
+Alternatively, in Netbeans you can open the project in the _/server_ folder and either run it for desktop mode (hit F6) or debug it (hit Ctrl F5). For other running modalities, right click on Server module, select Custom and then choose one of the following: _Run in server mode_, _Run in demo server mode_ or _Debug integration_
   
 ### Deploy
 
@@ -109,3 +173,8 @@ package: org.mortbay
 
 * jdatapath-alpha2.jar
     * this one has even a jdatapath.dll !!
+
+
+### Todo 
+
+Assemble dependencies in lib folders and make a deployable WAR
