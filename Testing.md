@@ -6,7 +6,7 @@
 
 ### Testing the server
 
-Tests are in _extensions/odrext/tests/server_. They are divided in regular tests and integration tests which end with "ITCase.java".
+OpenDataRise tests are in _/odrweb_ module. They are divided in regular tests and integration tests which end with "ITCase.java".
 
 Tests are written with the TestNG testing framework, which is fully compatible with Maven. To run regular tests:
 
@@ -24,7 +24,7 @@ mvn integration-test
 
 ```
 
-or in Netbeans by right clicking on Odr extension _module-> Custom-> Odr integration test_
+or in Netbeans by right clicking on _odrweb_ module-> Custom-> Test integration
 
 
 ### Testing the UI
