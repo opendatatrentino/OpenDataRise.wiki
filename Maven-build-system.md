@@ -14,9 +14,9 @@ _______________________________________________
 
 ### Run/debug
 
-Project can only be run with maven >= 3 for now, as it used to find the classpath given the dependencies. You also need a JDK >= 1.6 (either OpenJDK or Oracle JDK).
+You need a JDK >= 1.6 (either OpenJDK or Oracle JDK).
 
-To run the project, a _runDesktop_, a _debug_ and a _runServer_ maven profiles were created in the server project, plus a Netbeans _nbactions.xml_ to bind netbeans run and debug to activate the profiles. To run the project:
+To run the project:
 
 1) Clone it in your computer:
 
@@ -31,11 +31,11 @@ git clone https://github.com/trentorise/podr.git
 
 2) Configure and build
 
-Code is divided in 3 big modules: Refine main module in _/main_, Refine server in _/server_, and Open Data Rise extension in _/extensions/odrext_. For now code that should stay in _odrext_ is hold in _main_ module (_/main_) due to [this bug](https://github.com/opendatatrentino/OpenDataRise/issues/87).
+Code is divided in 2 big modules: Refine main module in _/main_, and ODR web in _/odrweb_.
 
 2.1) Set Maven settings.xml properties: 
 
-Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use (so to know what to put instead of _CKANALYZE-WEB-URL_) you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
+Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use  you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
 
 ```
 <servers>
@@ -55,21 +55,9 @@ Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in 
       <password>PASSWORD</password>
     </server>   
 </servers>
-<profiles>
- 	<profile>
- 	 	<activation>
-	 		<activeByDefault>true</activeByDefault>
-	 	</activation>	 
-        	 <properties>
-	 		<odr.testCatalog> http://dati.trentino.it</odr.testCatalog>
-	 		<odr.ckanalyze> CKANALYZE-WEB-URL </odr.ckanalyze>
-	 	</properties>	
- 	</profile>
-<profiles>
-```
 
-2.2) add conf folder:
-Ask David or Ivan to give you the 'conf' folder and add it both to _/extensions/odrext/_ and to _/server_ folder. 
+```
+2.2) Set webapp parameters in _/odreweb/src/main/webapp/WEB-INF/context.xml_
 
 2.3) build everything:
 
@@ -82,37 +70,18 @@ mvn clean install
 
 ```
 
+A WAR in _/odrweb/target/ will be produced. Using right-click _Build_ or _Clean and build_ on odrweb module in Netbeans will only produce an exploded WAR under _/odrweb/target/odrweb-VERSION_.
+
 3) Test it:
 
 See [[Testing page| Testing]]
 
-4) Run it. There are five run modes: debug, debug integration, desktop, server and demo server.
+4) Run it. There are five run modes: _debug_, _debug-integration_, _desktop_, _server_ and _demo-server_. Currently the only supported run modes are _debug_ and _debug-integration_
 
-To run it in debug mode (it will use mock services serverside thought for impianti di risalita csv)
-
-```
-
-cd server
-mvn -Pdebug validate
-
-```
-
-To run it in debug integration mode (with real disi services):
-
-```
-
-cd server
-mvn -Pdebug -PdebugIntegration validate
-
-```
- 
-for other modes use respectively _-PrunDesktop_, _-PrunServer_, _-PrunDemoServer_
-
-Alternatively, in Netbeans you can open the project in the _/server_ folder and either run it for desktop mode (hit F6) or debug it (hit Ctrl F5). For other running modalities, right click on Server module, select Custom and then choose one of the following: _Run in server mode_, _Run in demo server mode_ or _Debug integration_
   
 ### Deploy
 
-For now deploying is manual. Before deploying, you might run 
+For now deploying is manual, go to tomcat admin interface and upload the war. Before deploying, you might run 
 
 ```
 mvn animal-sniffer:check 
@@ -122,21 +91,36 @@ to ensure code is using only Java APIs <= 1.6
 
 ### Project structure 
 
-* folder structure is kept as for the original ant build. So directory 'build' is used as target
-* root pom is of packaging 'pom' and it is split into _main_, _server_ and _extensions_ modules 
-* Each extension has its own pom
-* main and server folders have local repo folders for jars not found in maven central. Their groupid is org.openrefine.opendata.deps
-* lib folders must not contain jars for now, and anyway their content is gitignored. In the future we will build dependencies inside them
-* Couldn't find a way to run the project from root pom, to this end the project in _server_ folder must be used.
+Root pom named _odrapp_ is of packaging 'pom' and it is split into _main_, _extensions_ and _odrweb_ modules. 
+
+#### Original Refine parts
+
+* Refine core lives in _/main_ folder and is customized with OpenDataRise changes. 
+* folder structure of _/main_ is kept as for the original ant build. So directory 'build' is used as target. Folder _/main/tests/server/_ contains original Refine tests.
+* _/main_ and refine _/extensions/*_ folders have local repo folders for jars not found in maven central. Their groupid is _org.openrefine.opendata.deps_
+* _lib_ folders must not contain jars for now, and anyway their content is gitignored. 
 * java part of rdf extension is integrated into core, but javascript part remains in extensions/rdf-extension folder
+* _/extensions_ folder groups original Refine extensions, and it has its own _pom.xml_.
+* Each extension also has its own _pom.xml_
+* Refine custom Jetty server once in folder _/server was deleted, we now use Tomcat 7 as out reference server
+* Refine useless broker in _/broker_ folder was deleted
+
+#### New ODR code 
+
+New odr code lives in _/odrweb_
+
+* folder structure of _/odrweb_ follows Maven standard. Odrweb contains odr additions to Refine and new tests for Odr specific parts.
 * code has source compatible with Java 1.6 and targets Java 1.6 JRE
-* the core (which resides in _main_ folder) is customized with OpenDataRise changes. Nonetheless, OpenDataRise specific javascript and java tests are held in extensions/odrext, in the hope OpenDataRise will become just an extension of Refine. 
+* the core (which resides in _/main_ folder) is customized with OpenDataRise changes. Nonetheless, 
+OpenDataRise java code and tests live in _/odrweb/_. Refine web framework _Butterfly_ doesn't load any Java class anymore at runtime, all jars are loaded by Tomcat. Butterfly is only used to manage OpenDataRise HTML assets such as html pages and javascript code, which are held in _/odrweb/src/main/webapp/extensions/odrext/module/_ 
 
-### Dependencies
+### Dependencies 
 
-#### Main
+#### Logging
 
-couldn't find:
+Refine used old log4j 1.2 and slf4j. We now use Logback and route calls from log4j to it.
+
+#### Deps not found in Maven Central:
 
 * ant-tools-1.8.0  
 * arithcode-1.1
@@ -155,26 +139,3 @@ Source code is [here](https://code.google.com/p/lessen/source/browse/#svn%2Ftrun
 * vicino-1.1   mmm this should be metaweb stuff
 * serializer.jar, xml-apis.jar and resolver.jar should be dependencies of xercesImpl (which I found)
 	
-
-#### Server
-
-the servlet-api-2.5 is for Jetty 6.1.11, I found it in Central:
-
-```
-Manifest-Version: 1.0
-Archiver-Version: Plexus Archiver
-Created-By: 1.5.0_13 (Apple Inc.)
-Built-By: jesse
-Build-Jdk: 1.5.0_13
-implementation-version: 6.1.11
-mode: development
-package: org.mortbay
-```
-
-* jdatapath-alpha2.jar
-    * this one has even a jdatapath.dll !!
-
-
-### Todo 
-
-Assemble dependencies in lib folders and make a deployable WAR
