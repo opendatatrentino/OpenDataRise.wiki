@@ -8,8 +8,6 @@ Project build is mavenized and the output WAR file can be easily deployed to Tom
 
 [Dependencies](Maven build system#dependencies)
 
-[Todo](Maven build system#todo)
-
 _______________________________________________
 
 ### Run/debug
