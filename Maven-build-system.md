@@ -68,7 +68,7 @@ mvn clean install
 
 ```
 
-A WAR in _/odrweb/target/ will be produced. Using right-click _Build_ or _Clean and build_ on odrweb module in Netbeans will only produce an exploded WAR under _/odrweb/target/odrweb-VERSION_.
+A WAR in _/odrweb/target/_ will be produced. Using right-click _Build_ or _Clean and build_ on odrweb module in Netbeans will only produce an exploded WAR under _/odrweb/target/odrweb-VERSION_.
 
 3) Test it:
 
