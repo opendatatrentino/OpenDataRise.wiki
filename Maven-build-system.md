@@ -100,8 +100,8 @@ Root pom named _odrapp_ is of packaging 'pom' and it is split into _main_, _exte
 * java part of rdf extension is integrated into core, but javascript part remains in extensions/rdf-extension folder
 * _/extensions_ folder groups original Refine extensions, and it has its own _pom.xml_.
 * Each extension also has its own _pom.xml_
-* Refine custom Jetty server once in folder _/server was deleted, we now use Tomcat 7 as out reference server
-* Refine useless broker in _/broker_ folder was deleted
+* Refine custom Jetty server once in folder _/server was deleted, we now use Tomcat 7 as our reference server
+* Refine useless Broker in _/broker_ folder was deleted
 
 #### New ODR code 
 
