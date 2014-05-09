@@ -1,5 +1,6 @@
 __OpenDataRise - Users__
   * [[Introduction | Introduction for users]]
+  * [[Reporting errors]]
 
 __OpenDataRise - Developers__
   * [[Home]]
