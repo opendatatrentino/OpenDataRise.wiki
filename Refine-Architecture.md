@@ -169,5 +169,9 @@ Jeez...
 
 There are two views of data, the row model and the record model. [Record model](http://googlerefine.blogspot.it/2012/03/difference-between-record-and-row.html) takes rows that have a null value in the first column and visually make them share the same id of the first row that has a value different than null. Exporting does not fill null values with upper rows values, though.
 
+#### Serialization
+
+Serialization is done with JSON.org library plus sometimes Jackson (see i.e. [Cell.loadStreaming(JsonParser jp, Pool pool](https://github.com/OpenRefine/OpenRefine/blob/master/main/src/com/google/refine/model/Cell.java) ).
+
 Other
 ----------
