@@ -74,8 +74,18 @@ A WAR in _/odrweb/target/_ will be produced. Using right-click _Build_ or _Clean
 
 See [[Testing page| Testing]]
 
-4) Run it. There are five run modes: _debug_, _debug-integration_, _desktop_, _server_ and _demo-server_. Currently the only supported run modes are _debug_ and _debug-integration_
+4) Run it. There are five run modes: _debug_, _debug-integration_, _desktop_, _server_ and _demo-server_. Currently the only supported run modes are _debug_ and _debug-integration_. The mode in which ODR will run is indicated in file _odrweb/src/main7webapp/META-INF/context.xml_
 
+To run ODR with an embedded tomcat server:
+
+```
+mvn tomcat7:run-war
+```
+
+This will run an instance available at http://localhost:9090/odrweb
+
+TODO this modality is lengthy to build and test. So far, only IntelliJ Ultimate seems capable to properly handle the project. Netbeans 8.0 has bugs, and we still have to try out Eclipse.
+TODO write instructions for netbeans/eclipse, find way to change context.xml during build
   
 ### Deploy
 
