@@ -8,7 +8,7 @@
 
 ### Debugging
 
-For fast iterative development, a jetty server maven plugin is provided (to be used instead of the tomcat plugin). To run jetty, from _odrweb_ directory, type:
+For fast iterative development, a jetty server maven plugin is provided (to be used instead of the tomcat plugin). To run jetty, from _/odrweb_ directory, type:
 
 ```
 mvnDebug jetty:run
