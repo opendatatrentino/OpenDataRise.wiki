@@ -4,6 +4,8 @@
 
 [Datasets](Testing#datasets)
 
+[Debugging](Testing#debugging)
+
 ### Testing the server
 
 OpenDataRise tests are in _/odrweb_ module. They are divided in regular tests and integration tests which end with "ITCase.java".
@@ -52,3 +54,35 @@ For testing we will concentrate on the following datasets:
 [Organizzazioni certificate family audit](http://dati.trentino.it/dataset/organizzazioni-certificate-family-audit)
 
 Has many column types, including geographical coordinates
+
+### Debugging
+
+To speed up development, a jetty server plugin is provided. To run it:
+
+```
+mvnDebug jetty:run
+```
+
+Console should show something like
+
+```
+Preparing to Execute Maven in Debug Mode
+Listening for transport dt_socket at address: 8000
+```
+
+In order for the server to really start, it is necessary to attach to it a debugger. This can be done in Netbeans 8.0 with Debug -> Attach Debugger configured as in the picture:
+
+[[images/netbeans-debugger.png|width=400px |align=center]]
+
+Once the debugger gets attached, jetty will run an instance of ODR available at http://localhost:4444/odrweb
+
+NOTE: Some Netbeans bug prevents Netbeans _Debug project_ action from working, so attaching the debugger is the only option for now.
+
+Since Jetty directly uses files and classes present in their original location, no rebuild is necessary upon Javascript or Java file changes. With the debugger attached it is even possible to modify code in Java methods and hit _Apply code changes_ button to recompile and hot reload class without need to restart the server. Only existing methods can be modified though, so it is not possible to add new ones.
+
+[[images/netbeans-apply-code-changes.png|width=400px |align=center]]
+
+TODO find way to set runmode during build
+  
+
+
