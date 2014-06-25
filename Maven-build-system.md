@@ -79,12 +79,13 @@ See [Debugging and Testing page](https://github.com/opendatatrentino/OpenDataRis
 To run ODR with an embedded tomcat server:
 
 ```
+cd odrweb
 mvn tomcat7:run-war
 ```
 
 This will run an instance available at http://localhost:5555/odrweb
 
-The embedded tomcat server is intended to mimic a production setting, but running ODR on it is lengthy to build and test. To speed up development, see next paragraph.  
+The embedded tomcat server is intended to mimic a production setting, but building the WAR takes too long for iterative development. For this purpose, see next paragraph.  
 
 5) Develop/Debug it
 
