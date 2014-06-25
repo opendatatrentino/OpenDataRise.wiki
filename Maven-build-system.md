@@ -1,6 +1,6 @@
 Project build is mavenized and the output WAR file can be easily deployed to Tomcat. Netbeans editor is fully supported and there are project files for IntelliJ IDEA. Apparently Eclipse has some issue recognizing paths, because of Refine custom folder structure.
 
-[Run/debug](Maven build system#rundebug)
+[Build and run](Maven build system#build-and-run)
 
 [Deploy](Maven build system#deploy)
 
@@ -10,11 +10,11 @@ Project build is mavenized and the output WAR file can be easily deployed to Tom
 
 _______________________________________________
 
-### Run/debug
+### Build and run
 
 You need a JDK >= 1.6 (either OpenJDK or Oracle JDK) and Maven 3.0.5 . Other versions of Maven are currently not supported .
 
-To run the project:
+To build/run the project:
 
 1) Clone it in your computer:
 
