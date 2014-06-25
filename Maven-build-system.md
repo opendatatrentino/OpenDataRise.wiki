@@ -87,6 +87,7 @@ This will run an instance available at http://localhost:5555/odrweb
 The embedded tomcat server is intended to mimic a production setting, but running ODR on it is lengthy to build and test. To speed up development, see next paragraph.  
 
 5) Develop/Debug it
+
 See [Debugging and Testing page](https://github.com/opendatatrentino/OpenDataRise/wiki/Debugging and Testing#debugging)
 
 ### Deploy
