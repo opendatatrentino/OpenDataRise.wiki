@@ -1,4 +1,4 @@
-Project build is mavenized and the output WAR file can be easily deployed to Tomcat. Netbeans editor is fully supported. Apparently Eclipse has some issue recognizing paths, because of Refine custom folder structure.
+Project build is mavenized and the output WAR file can be easily deployed to Tomcat. Netbeans editor is fully supported and there are project files for IntelliJ IDEA. Apparently Eclipse has some issue recognizing paths, because of Refine custom folder structure.
 
 [Run/debug](Maven build system#rundebug)
 
