@@ -2,9 +2,9 @@
 
 [Testing the UI](Testing#testing-the-ui)
 
-[Datasets](Testing#datasets)
-
 [Debugging](Testing#debugging)
+
+[Datasets](Testing#datasets)
 
 ### Testing the server
 
@@ -40,21 +40,6 @@ putting a number from 2 to 7 for X.
 
 Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
 
-### Datasets
-
-For testing we will concentrate on the following datasets:
-
-
-* Synthetic dataset of 4 rows like the one used in the mockups
-* Dataset of [certified products](http://dati.trentino.it/dataset/prodotti-certificati/resource/fe507a10-4c49-4b18-8bf6-6705198cfd42)
-* Dataset of [Impianti di risalita](http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013)
-
-##### Other interesting datasets:
-
-[Organizzazioni certificate family audit](http://dati.trentino.it/dataset/organizzazioni-certificate-family-audit)
-
-Has many column types, including geographical coordinates
-
 ### Debugging
 
 To speed up development, a jetty server plugin is provided. To run it:
@@ -84,5 +69,20 @@ Since Jetty directly uses files and classes present in their original location, 
 
 TODO find way to set runmode during build
   
+### Datasets
+
+For testing we will concentrate on the following datasets:
+
+
+* Synthetic dataset of 4 rows like the one used in the mockups
+* Dataset of [certified products](http://dati.trentino.it/dataset/prodotti-certificati/resource/fe507a10-4c49-4b18-8bf6-6705198cfd42)
+* Dataset of [Impianti di risalita](http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013)
+
+##### Other interesting datasets:
+
+[Organizzazioni certificate family audit](http://dati.trentino.it/dataset/organizzazioni-certificate-family-audit)
+
+Has many column types, including geographical coordinates
+
 
 
