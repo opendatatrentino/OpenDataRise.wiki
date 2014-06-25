@@ -29,7 +29,7 @@ Once the debugger gets attached, jetty will run an instance of ODR available at 
 
 NOTE: Some Netbeans bug prevents Netbeans _Debug project_ action from working, so attaching the debugger is the only option for now.
 
-Since Jetty directly uses files and classes present in their original location, no rebuild is necessary upon Javascript or Java file changes. With the debugger attached it is even possible to modify code in Java methods and hit _Apply code changes_ button to recompile and hot reload class without need to restart the server. Only existing methods can be modified though, so it is not possible to add new ones.
+Since Jetty directly uses files and classes present in their original location, no rebuild is necessary upon Javascript or Java file changes. With the debugger attached it is even possible to modify code in Java methods and hit _Apply code changes_ button (see picture) to recompile and hot reload class without need to restart the server. Only existing methods can be modified though, so it is not possible to add new ones.
 
 [[images/netbeans-apply-code-changes.png|width=400px |align=center]]
 
