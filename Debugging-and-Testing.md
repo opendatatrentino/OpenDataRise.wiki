@@ -25,7 +25,7 @@ In order for the server to really start, it is necessary to attach a debugger to
 
 [[images/netbeans-debugger.png|width=400px |align=center]]
 
-Once the debugger gets attached, jetty will run an instance of ODR available at http://localhost:4444/odrweb
+Once the debugger gets attached, jetty will run an instance of ODR available at _http://localhost:4444/odrweb_
 
 NOTE: Some Netbeans bug prevents Netbeans _Debug project_ action from working, so attaching the debugger is the only option for now.
 
