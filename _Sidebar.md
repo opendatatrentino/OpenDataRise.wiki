@@ -7,7 +7,7 @@ __OpenDataRise - Developers__
   * [[Architecture  | OpenDataRise Architecture]]
   * [[Maven build system]]
   * [[Coding style]]
-  * [[Testing]]
+  * [[Debugging and Testing]]
 
 __OpenRefine__
   * [[Architecture | Refine Architecture]]
