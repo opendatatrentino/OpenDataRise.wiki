@@ -21,7 +21,7 @@ Preparing to Execute Maven in Debug Mode
 Listening for transport dt_socket at address: 8000
 ```
 
-In order for the server to really start, it is necessary to attach to it a debugger. This can be done in Netbeans 8.0 with Debug -> Attach Debugger configured as in the picture:
+In order for the server to really start, it is necessary to attach a debugger to it. This can be done in Netbeans 8.0 with Debug -> Attach Debugger configured as in the picture:
 
 [[images/netbeans-debugger.png|width=400px |align=center]]
 
