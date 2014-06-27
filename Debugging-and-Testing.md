@@ -96,7 +96,7 @@ Most of the parameters of ODR along with their description and default values ca
 
 #### Logging
 
-Logging is configured by _conf/public/logback.xml_ . This file is used when debugging, testing and also in _server_ mode. When debugging with Jetty, ODR will automatically pick logback.xml from the private folder, if present (there won't be need to enable the _private_ profile in this case). _conf/public/logback.xml_ is used also in server mode because when building the WAR the file is copied to the _WEB-INF/_ directory.
+Logging is configured by _conf/public/logback.xml_ . This file is used when debugging, testing and also in server mode. When debugging with Jetty, ODR will automatically pick logback.xml from the private folder, if present (there won't be need to enable the _private_ profile in this case). _conf/public/logback.xml_ is used also in server mode because when building the WAR the file is copied to the _WEB-INF/_ directory.
 
 #### Server configuration
 
