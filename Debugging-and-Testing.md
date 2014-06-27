@@ -1,39 +1,14 @@
-[Debugging](Debugging and Testing#debugging)
 
 [Testing the server](Debugging and Testing#testing-the-server)
 
 [Testing the UI](Debugging and Testing#testing-the-ui)
 
+[Debugging](Debugging and Testing#debugging)
+
+[Debugging](Debugging and Testing#configuration)
+
 [Datasets](Debugging and Testing#datasets)
 
-### Debugging
-
-For fast iterative development, a jetty server maven plugin is provided (to be used instead of the tomcat plugin). To run jetty, from _/odrweb_ directory, type:
-
-```
-mvnDebug jetty:run
-```
-
-Console should show something like
-
-```
-Preparing to Execute Maven in Debug Mode
-Listening for transport dt_socket at address: 8000
-```
-
-In order for the server to really start, it is necessary to attach a debugger to it. This can be done in Netbeans 8.0 with _Debug -> Attach Debugger_ configured as in the picture:
-
-[[images/netbeans-debugger.png|width=400px |align=center]]
-
-Once the debugger gets attached, jetty will run an instance of ODR available at _http://localhost:4444/odrweb_
-
-NOTE: Some Netbeans bug prevents Netbeans _Debug project_ action from working, so attaching the debugger is the only option for now.
-
-Since Jetty directly uses files and classes present in their original location, no rebuild is necessary upon Javascript or Java file changes. With the debugger attached it is even possible to modify code in Java methods and hit _Apply code changes_ button (see picture) to recompile and hot reload class without need to restart the server. Only existing methods can be modified though, so it is not possible to add new ones.
-
-[[images/netbeans-apply-code-changes.png|width=400px |align=center]]
-
-TODO find way to set runmode during build
 
 ### Testing the server
 
@@ -70,6 +45,71 @@ putting a number from 2 to 7 for X.
 Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
 
 
+### Debugging
+
+For fast iterative development, a jetty server maven plugin is provided (to be used instead of the tomcat plugin). To run jetty, from _/odrweb_ directory, type:
+
+```
+mvnDebug jetty:run
+```
+
+Console should show something like
+
+```
+Preparing to Execute Maven in Debug Mode
+Listening for transport dt_socket at address: 8000
+```
+
+In order for the server to really start, it is necessary to attach a debugger to it. This can be done in Netbeans 8.0 with _Debug -> Attach Debugger_ configured as in the picture:
+
+[[images/netbeans-debugger.png|width=400px |align=center]]
+
+Once the debugger gets attached, jetty will run an instance of ODR available at _http://localhost:4444/odrweb_
+
+NOTE: Some Netbeans bug prevents Netbeans _Debug project_ action from working, so attaching the debugger is the only option for now.
+
+Since Jetty directly uses files and classes present in their original location, no rebuild is necessary upon Javascript or Java file changes. With the debugger attached it is even possible to modify code in Java methods and hit _Apply code changes_ button (see picture) to recompile and hot reload class without need to restart the server. Only existing methods can be modified though, so it is not possible to add new ones.
+
+[[images/netbeans-apply-code-changes.png|width=400px |align=center]]
+
+### Configuration 
+
+The important files to configure ODR are listed here:
+
+```
+odrapp/
+  - conf
+      |- private
+      |- public
+           |- logback.xml
+           |- jetty-override-web.xml
+  - odrweb
+       |- src
+           |- java
+                |- webapp
+                     |- WEB-INF
+                           |- web.xml
+```
+
+#### Webapp parameters
+
+Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. When debugging, parameters should be changed instead by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf/public_ folder, which is versioned and should not be changed. To use the template, copy it to the private folder and edit as you please. All the content in the _private_ folder is not versioned and can thus contain passwords. Then, to make ODR aware of the file _jetty-override-web.xml_ when running maven, you have to enable the profile _private_ by adding _-Pprivate_ on the command line.
+
+#### Logging
+
+Logging is configured by _conf/public/logback.xml_ . This file is used when debugging, testing and also in _server_ mode. When debugging with Jetty, ODR will automatically pick logback.xml from the private folder, if present (there won't be need to enable the _private_ profile in this case). _conf/public/logback.xml_ is used also in _server_ mode because when building the WAR the file is copied to the _WEB-INF/_ directory inside the WAR. 
+
+#### Server configuration
+
+When building the WAR the directory _private_ is totally ignored. To configure the WAR, the recommended mode is to pass to the container Tomcat a _context.xml_ file overriding values specified in _web.xml_.
+Also, to configure logging in _server_ mode, it's possible to pass to Tomcat an external _logback.xml_ by setting in the context.xml an absolute path to the file like this:
+
+```
+  <Parameter name="refine.logback.filpath" value="/etc/mydir/mylogback.xml" override="1"/>
+```
+
+
+TODO find way to set runmode during build
   
 ### Datasets
 
