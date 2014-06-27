@@ -92,7 +92,7 @@ odrapp/
 
 #### Webapp parameters
 
-Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. Both jetty when debugging and Tomcat on deployment will read this file. When debugging, parameters should be changed by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf/public_ folder, which is versioned and should not be changed. To use the template, copy it to the private folder and edit as you please. All the content in the _private_ folder is not versioned and can thus contain passwords. Then, to make ODR aware of the file _jetty-override-web.xml_ when running maven, you have to enable the profile _private_ by adding _-Pprivate_ on the command line.
+Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. Both jetty when debugging and Tomcat on deployment will read this file. When debugging, parameters should be changed by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf/public_ folder, which is versioned and should not be changed. To use the template, copy it to the private folder and edit as you please. All the content in the _private_ folder is not versioned and can thus contain passwords. To make ODR aware of the file _jetty-override-web.xml_ when running maven, you have to enable the profile _private_ by adding _-Pprivate_ on the command line.
 
 #### Logging
 
