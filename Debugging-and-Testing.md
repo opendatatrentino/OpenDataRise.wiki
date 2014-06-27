@@ -73,7 +73,7 @@ Since Jetty directly uses files and classes present in their original location, 
 
 ### Configuration 
 
-ODR should work out of the box (or out of git). So there should be no necessity of configuration for testing, debugging or running in server mode. todo put here mention to public services we offer. However, to develop ODR or configure the deployed WAR you will need to be aware of/tweak the following files:
+ODR should work out of the box (or out of git). So there should be no necessity of configuration for testing, debugging or running in any mode. todo put here mention to public services we offer. However, to develop ODR or configure the deployed WAR you will need to be aware of/tweak the following files:
 
 ```
 odrapp/
