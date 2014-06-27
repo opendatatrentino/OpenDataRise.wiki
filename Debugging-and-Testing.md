@@ -101,7 +101,7 @@ Logging is configured by _conf/public/logback.xml_ . This file is used when debu
 #### Server configuration
 
 When building the WAR the directory _conf/private_ is totally ignored. To configure the WAR, the recommended mode is to pass to the container Tomcat an external _context.xml_ file overriding values specified in _web.xml_.
-Also, to configure logging in _server_ mode, it's possible to pass to Tomcat an external _logback.xml_ by setting in the context.xml an absolute path to the file like this:
+Also, to configure logging in _server_ mode, it's possible to pass to Tomcat an external _logback.xml_ by setting in the external _context.xml_ an absolute path to the file like this:
 
 ```
   <Parameter name="refine.logback.filepath" value="/etc/mydir/mylogback.xml" override="1"/>
