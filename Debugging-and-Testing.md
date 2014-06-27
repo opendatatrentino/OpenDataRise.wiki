@@ -73,7 +73,7 @@ Since Jetty directly uses files and classes present in their original location, 
 
 ### Configuration 
 
-The important files to configure ODR are listed here:
+ODR should work out of the box (or out of git). So there should be no necessity of configuration for testing, debugging or running in server mode. todo put here mention to public services we offer. However, to develop ODR or configure the deployed WAR you will need to be aware of/tweak the following files:
 
 ```
 odrapp/
@@ -92,19 +92,19 @@ odrapp/
 
 #### Webapp parameters
 
-Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. When debugging, parameters should be changed instead by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf/public_ folder, which is versioned and should not be changed. To use the template, copy it to the private folder and edit as you please. All the content in the _private_ folder is not versioned and can thus contain passwords. Then, to make ODR aware of the file _jetty-override-web.xml_ when running maven, you have to enable the profile _private_ by adding _-Pprivate_ on the command line.
+Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. Both jetty when debugging and Tomcat on deployment will read this file. When debugging, parameters should be changed by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf/public_ folder, which is versioned and should not be changed. To use the template, copy it to the private folder and edit as you please. All the content in the _private_ folder is not versioned and can thus contain passwords. Then, to make ODR aware of the file _jetty-override-web.xml_ when running maven, you have to enable the profile _private_ by adding _-Pprivate_ on the command line.
 
 #### Logging
 
-Logging is configured by _conf/public/logback.xml_ . This file is used when debugging, testing and also in _server_ mode. When debugging with Jetty, ODR will automatically pick logback.xml from the private folder, if present (there won't be need to enable the _private_ profile in this case). _conf/public/logback.xml_ is used also in _server_ mode because when building the WAR the file is copied to the _WEB-INF/_ directory inside the WAR. 
+Logging is configured by _conf/public/logback.xml_ . This file is used when debugging, testing and also in _server_ mode. When debugging with Jetty, ODR will automatically pick logback.xml from the private folder, if present (there won't be need to enable the _private_ profile in this case). _conf/public/logback.xml_ is used also in server mode because when building the WAR the file is copied to the _WEB-INF/_ directory.
 
 #### Server configuration
 
-When building the WAR the directory _private_ is totally ignored. To configure the WAR, the recommended mode is to pass to the container Tomcat a _context.xml_ file overriding values specified in _web.xml_.
+When building the WAR the directory _conf/private_ is totally ignored. To configure the WAR, the recommended mode is to pass to the container Tomcat an external _context.xml_ file overriding values specified in _web.xml_.
 Also, to configure logging in _server_ mode, it's possible to pass to Tomcat an external _logback.xml_ by setting in the context.xml an absolute path to the file like this:
 
 ```
-  <Parameter name="refine.logback.filpath" value="/etc/mydir/mylogback.xml" override="1"/>
+  <Parameter name="refine.logback.filepath" value="/etc/mydir/mylogback.xml" override="1"/>
 ```
 
 
