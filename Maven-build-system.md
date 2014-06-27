@@ -74,7 +74,7 @@ A WAR in _/odrweb/target/_ will be produced. Using right-click _Build_ or _Clean
 
 See [Debugging and Testing page](https://github.com/opendatatrentino/OpenDataRise/wiki/Debugging and Testing#testing-the-server)
 
-4) Run it. There are five run modes: _debug_, _debug-integration_, _desktop_, _server_ and _demo-server_. By default ODR runs in _desktop_ mode (whatever this might mean). The mode in which ODR will run is indicated in file _odrweb/src/main/webapp/WEB-INF/web.xml_
+4) Run it. There are five run modes: _debug_, _debug-integration_, _desktop_, _server_ and _demo-server_. Currently, the only supported modes are _debug_, _debug-integration_, and _server_, which is the default mode. The mode in which ODR will run is indicated in file _odrweb/src/main/webapp/WEB-INF/web.xml_
 
 To run ODR with an embedded tomcat server:
 
