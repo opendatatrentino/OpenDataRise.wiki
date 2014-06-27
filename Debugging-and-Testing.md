@@ -1,11 +1,10 @@
-
 [Testing the server](Debugging and Testing#testing-the-server)
 
 [Testing the UI](Debugging and Testing#testing-the-ui)
 
 [Debugging](Debugging and Testing#debugging)
 
-[Debugging](Debugging and Testing#configuration)
+[Configuration](Debugging and Testing#configuration)
 
 [Datasets](Debugging and Testing#datasets)
 
