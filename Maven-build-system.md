@@ -55,7 +55,7 @@ Your Maven  _USER-DIR/.m2/settings.xml_ folder must have some properties set in 
 </servers>
 
 ```
-2.2) Set webapp parameters in _/odreweb/src/main/webapp/WEB-INF/web.xml_
+2.2) Copy all files in _/conf-template_ in _/conf_
 
 2.3) build everything:
 
