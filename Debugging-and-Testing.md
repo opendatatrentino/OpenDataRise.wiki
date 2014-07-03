@@ -102,9 +102,9 @@ odrapp/
 
 Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. Both jetty when debugging and Tomcat on deployment will read this file. When debugging, parameters should be changed by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf-template folder, which is versioned and should not be changed. To use the template, copy it to the private _/conf_ folder and edit as you please. All the content in the _/conf_ folder is not versioned and can thus contain passwords. 
 
-** TODO Currently _sweb-webapi-model.properties_ contain passwords AND is versioned. **, we must find a way to eliminate it.
+** TODO Currently _sweb-webapi-model.properties_ contains passwords AND is versioned. **, we must find a way to eliminate it.
 
-** TODO Currently context.xml contain passwords AND is versioned. **, we must find a way to eliminate it.
+** TODO Currently _context.xml_ contains passwords AND is versioned. **, we must find a way to eliminate it.
 
 
 #### Logging
@@ -119,7 +119,7 @@ Also, to configure logging in _server_ mode, it's possible to pass to Tomcat an 
   <Parameter name="refine.logback.filepath" value="/etc/mydir/mylogback.xml" override="1"/>
 ```
 
-TODO currently we don't pass an external context to Tomcat, we just let it use the versioned _context.xml_ inside the WAR which contains passwords (which is of course a very bad thing).
+TODO currently we don't pass an external context.xml to Tomcat, we just let it use the versioned _context.xml_ inside the WAR which contains passwords (which is of course a very bad thing).
 
 TODO find way to set runmode during build
   
