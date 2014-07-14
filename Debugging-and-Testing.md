@@ -32,30 +32,6 @@ mvn integration-test
 or in Netbeans by right clicking on _odrweb_ module-> Custom-> Test integration
 
 
-### Testing the UI
-
-
-#### Running Java script for impianti di risalita
-
-To quickly reach a step for _Impianti di risalita_ dataset, run server in _debug_ mode (not _debug integration_ mode!) and type in javascript console: 
-
-```
-Odr.debug.reachImpiantiDiRisalitaStep(X)
-```
-
-putting a number from 2 to 6 for X.
-
-Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
-
-#### Running operations extracted from history
-
-This function in the browser allows to access history as JSON object:
-
-```
-ui.historyPanel._data
-```
-
-TODO write how to call apply history with json object
 
 ### Debugging
 
@@ -83,6 +59,30 @@ NOTE: Some Netbeans bug prevents Netbeans _Debug project_ action from working, s
 Since Jetty directly uses files and classes present in their original location, no rebuild is necessary upon Javascript or Java file changes. With the debugger attached it is even possible to modify code in Java methods and hit _Apply code changes_ button (see picture) to recompile and hot reload class without need to restart the server. Only existing methods can be modified though, so it is not possible to add new ones.
 
 [[images/netbeans-apply-code-changes.png|width=400px |align=center]]
+
+#### Debugging test datasets
+
+##### Running Java operations for Impianti di risalita
+
+To quickly reach a step for _Impianti di risalita_ dataset, run server in _debug_ mode (not _debug integration_ mode!) and type in javascript console: 
+
+```
+Odr.debug.reachImpiantiDiRisalitaStep(X)
+```
+
+putting a number from 2 to 6 for X.
+
+Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
+
+##### Running operations extracted from history
+
+This function in the browser allows to access history as JSON object:
+
+```
+ui.historyPanel._data
+```
+
+TODO write how to call apply history with json object
 
 ### Configuration 
 
