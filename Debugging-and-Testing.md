@@ -1,7 +1,5 @@
 [Testing the server](Debugging and Testing#testing-the-server)
 
-[Testing the UI](Debugging and Testing#testing-the-ui)
-
 [Debugging](Debugging and Testing#debugging)
 
 [Configuration](Debugging and Testing#configuration)
