@@ -34,15 +34,28 @@ or in Netbeans by right clicking on _odrweb_ module-> Custom-> Test integration
 
 ### Testing the UI
 
+
+#### Running Java script for impianti di risalita
+
 To quickly reach a step for _Impianti di risalita_ dataset, run server in _debug_ mode (not _debug integration_ mode!) and type in javascript console: 
 
 ```
 Odr.debug.reachImpiantiDiRisalitaStep(X)
 ```
-putting a number from 2 to 7 for X.
+
+putting a number from 2 to 6 for X.
 
 Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
 
+#### Running operations in extracted from history
+
+This function in the browser allows to access history as JSON object:
+
+```
+ui.historyPanel._data
+```
+
+TODO write how to call apply history with json object
 
 ### Debugging
 
