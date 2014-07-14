@@ -47,7 +47,7 @@ putting a number from 2 to 6 for X.
 
 Then go to Open project-> select the first project you see. Project in the status at the beginning of the desired step X should appear.
 
-#### Running operations in extracted from history
+#### Running operations extracted from history
 
 This function in the browser allows to access history as JSON object:
 
