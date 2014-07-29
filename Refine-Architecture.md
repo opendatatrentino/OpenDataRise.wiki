@@ -58,7 +58,7 @@ _______
 * the reconciliation progress bar in the column header is relative to all rows, not only the ones selected by the facets
 * Export is done only with the rows currently selected by the facets
 * Facets are updated when other facets change (that is, when the db view is changed), but they are not changed when cells are edited (!)
-* Counts in _ListFacet_ are made putting strings of objects to count as keys in a map with _ StringUtils.toString()_. Unfortunately, filtering of rows done in _ExpressionEqualRowFilter_ uses standard Java _.equals_ method instead, except for Number instances which are casted to Double before comparison. This can cause mismatches in counts and actual filtered rows. To add to the confusion GREL equality with _==_ uses only Java _.equals_.
+* Counts in _ListFacet_ are made putting strings of objects to count as keys in a map with  _StringUtils.toString()_. Unfortunately, filtering of rows done in _ExpressionEqualRowFilter_ uses standard Java _.equals_ method instead, except for Number instances which are casted to Double before comparison. This can cause mismatches in counts and actual filtered rows. To add to the confusion GREL equality with _==_ uses only Java _.equals_.
 
 #### Precomputes
 
