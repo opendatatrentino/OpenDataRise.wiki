@@ -8,7 +8,6 @@ For testing we will concentrate on the following datasets:
 
 ### Datasets known to work
 
-|odr version|Dataset name and link| Dataset type|
-|-----------|---------------------|csv|
-|0.3.0-p |[Impianti di risalita](http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013)|
---------
+|odr version|Dataset name and link|Dataset type|
+|-----------|---------------------|------------|
+|0.3.0-p |[Impianti di risalita](http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013)|csv|
