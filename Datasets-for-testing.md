@@ -7,7 +7,8 @@ For testing we will concentrate on the following datasets:
 
 
 ### Datasets known to work
----------
+
 |odr version|Dataset name and link|
+|-----------|---------------------|
 |0.3.0-p |Dataset of [Impianti di risalita](http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013)|
 --------
