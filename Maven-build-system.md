@@ -12,6 +12,8 @@ _______________________________________________
 
 ### Build and run
 
+__NOTE: Instructions here are for code staying in a private repo. When project is sufficiently stable, we'll publish it here in the public repository. Still, we keep public wiki updated, so you can get an idea of the product.__
+
 You need a JDK >= 1.6 (either OpenJDK or Oracle JDK) and Maven 3.0.5 . Other versions of Maven are currently not supported .
 
 To build/run the project:
