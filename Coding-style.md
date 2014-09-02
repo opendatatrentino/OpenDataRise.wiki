@@ -1,4 +1,3 @@
-
 [Code keywords](Coding style#code-keywords)
 
 [Localization](Coding style#localization)
@@ -71,8 +70,7 @@ Not-so-clean code is marked with
 
 #### odr todo
 
-### Localization (i18n)
-
+### Localization
 For displaying dates/numbers/currency we use Globalize.js. Don't use functions that change capitalization to display text. Let translators deal with it. When using capitalization to normalize text for searching, remember to include the locale, i.e. mystring.toLowerCase(Locale.ITALIAN)
 
 
