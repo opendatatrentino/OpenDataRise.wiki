@@ -1,3 +1,13 @@
+
+[Code keywords](Coding style#code-keywords)
+
+[Localization](Coding style#localization)
+
+___________________________________________________________
+
+
+### Code keywords
+
 We used some keywords in comments to identify certain code sections. They all start with _odr_.
 
 #### odr start/end
