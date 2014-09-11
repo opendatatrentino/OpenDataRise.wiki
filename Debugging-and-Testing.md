@@ -62,7 +62,7 @@ Since Jetty directly uses files and classes present in their original location, 
 
 ##### Running Java operations for Impianti di risalita
 
-To quickly reach a step for _Impianti di risalita_ dataset, run server in _debug_ mode (not _debug integration_ mode!) and type in javascript console: 
+To quickly reach a step for _Impianti di risalita_ dataset, run server in _debug_ mode (not _debug integration_ mode!) and type in the browser javascript console: 
 
 ```
 Odr.debug.reachImpiantiDiRisalitaStep(X)
@@ -71,6 +71,13 @@ Odr.debug.reachImpiantiDiRisalitaStep(X)
 
 putting a number from 2 to 6 for X. You will be then automatically redirected to a new project page at desired step.
 
+#### Mass disambiguation
+
+During testing, for long text user might be required to manually disambiguate lots of tags. This handy command, to be typed in the browser javascript console, disambiguates everything at once: 
+
+```
+Odr.debug.massDisambiguate()
+```
 
 ##### Running operations extracted from history
 
@@ -137,4 +144,3 @@ TODO find way to set runmode during build
 ### Datasets
 
 See [[Datasets for testing]] page.
-
