@@ -105,7 +105,7 @@ to ensure code is using only Java APIs <= 1.6
 
 ### Project structure 
 
-Root pom named _odrapp_ is of packaging 'pom' and it is split into _main_, _extensions_ and _odrweb_ modules. 
+Root pom named _odr_ is of packaging 'pom' and it is split into _main_, _extensions_ and _odrweb_ modules. 
 
 #### Original Refine parts
 
