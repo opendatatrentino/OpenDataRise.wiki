@@ -1,6 +1,7 @@
 __OpenDataRise - Users__
   * [[Introduction | Introduction for users]]
   * [[Reporting errors]]
+  * [[Semantic searching]]
 
 __OpenDataRise - Developers__
   * [[Home]]
