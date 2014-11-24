@@ -6,6 +6,7 @@ __OpenDataRise - Users__
 __OpenDataRise - Developers__
   * [[Home]]
   * [[Architecture  | OpenDataRise Architecture]]
+  * [[Mockups  | Mockups]]
   * [[Maven build system]]
   * [[Coding style]]
   * [[Debugging and Testing]]
