@@ -13,7 +13,7 @@ For testing we will concentrate on the following datasets:
 |0.3.0-p |[Impianti di risalita](http://dati.trentino.it/dataset/impianti-di-risalita-vivifiemme-2013)|csv|no entity is matched, they are all new|
 |0.3.0-p |[Prodotti certificati](/prodotti-chttp://dati.trentino.it/datasetertificati/resource/fe507a10-4c49-4b18-8bf6-6705198cfd42)|csv|all entities are MISSING, nlp and entity extraction don't work, there is error in json creation in last step|
 
-### Next Datasets
+### Datasets to be imported
 |Dataset name and link|Dataset type|
 |---------------------|------------|
 |[Osterie tipiche trentine](http://dati.trentino.it/dataset/osterie-tipiche-trentine/resource/d929339a-9e99-4157-8acd-bb223ce32eb4)|csv|
