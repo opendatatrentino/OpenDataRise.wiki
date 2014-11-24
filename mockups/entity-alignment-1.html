@@ -191,10 +191,12 @@
 
 
         <div style="margin-bottom: 15px;  border:solid; border-width:2px; border-color:red; padding:2px; min-width:100%;">            
+            <h3>
             <a   href="https://github.com/opendatatrentino/OpenDataRise/wiki/Mockups" >
                 ODR MOCKUPS 
             </a>
             <span style="font-weight:bold; padding-left:10px"> Entity Alignment cases v0.6 </span> <br/>
+            </h3>
             <br/>
             <table class="revision-table">
 
@@ -233,10 +235,18 @@
                 </tr>
             </table>
             <br/>
-            Shows possible cases that can happen during reconciliation of rows for a hypotetical entity type <i> Tourism Resort </i>. 
+            Shows possible cases that can happen during reconciliation of rows for a hypotetical entity type <i> Tourism Resort </i>. <br/>
+            <h4>Assumptions</h4>
+            <ul>
+                <li>incomplete entities are allowed - that is, there are not enough attributes to satisfy at least an identifieng set</li>
+                <li>inconsistent entities are allowed - it is possible to insert in the database an entity which has one identifying set equals to an existing entity but another identifying set which is different and cannot be merged</li>
+            </ul>
+              
+            <h4>Table description</h4>
             First five columns represent attributes from the dataset. Last two columns are other attributes from the etype. First seven rows only consider possible id results without considering eventual value updates and automerges. 
             In last row (Moena) some GUI is proposed to visualize updated values and provenance. Actual editing and merging should be done in a separate Entity alignment panel.  
-
+            
+            <h4>Instructions</h4>
             <ul>
                 <li> Hover on red circles to see a description of the relative item </li>
                 <li> Only Firefox browser with a recent version is supported</li>
