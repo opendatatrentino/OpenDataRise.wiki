@@ -2,203 +2,25 @@
 <html>
     <head>        
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-        <title>Odr Mockups - Entity Alignment 1</title>
+        <title id="mockdoc-title"></title>
 
-        <link href="odr-mocks.css" type="text/css" rel="stylesheet" />
+        <link href="mockdoc.css" type="text/css" rel="stylesheet" />
+        <link href="odrmocks.css" type="text/css" rel="stylesheet" />
         <link href="externals/jquery-ui/jquery-ui-odr-mocks.css" type="text/css" rel="stylesheet" />
-        <style>
-
-            .etype-bar {
-                font-weight:bold;
-                text-align:center;
-            }
-
-            .has-bz-tooltip {
-
-            }
-
-
-            .cell-status-box {
-                border:solid 1px; background-color:#FEE5FF;
-            }
-            .cell-status-bar {
-                display:flex; 
-                flex-direction:column; 
-                align-items:flex-end;
-                padding-bottom:4px;
-            }
-
-
-            .link-status {
-                padding-left:3px;
-                color : #767676;
-            }
-
-            .vertical-array > div {
-                border:solid;
-                border-width: 1px;                
-                padding:3px;
-            }
-
-            .semtext {
-                display:flex;
-                align-items:flex-start;
-                justify-content: space-between;
-                min-width:100%;
-                min-height:100%;
-            }
-
-            .structure  {
-
-                outline: medium solid;
-            }
-
-            .refine-datatype{
-                color:#009933;
-            }
-
-
-
-            .odr-invalid{
-                color:#D60000; // dark red
-            }
-
-            .all-elem {
-                display:flex; 
-                align-items:stretch;
-            }
-
-
-
-            .meaning{
-                color:#3333ff;   
-            }
-
-            .odr-tag{                
-                background-color: #FFFFC1;
-                border: 1px solid black;
-                border-radius: 5px;
-                border-color: #4E3100;
-                text-decoration: none;
-            }
-
-            .odr-tag:hover{
-                background-color: #FFFF55;
-                border: 1px solid black;
-                border-radius: 5px;
-                border-color: #4E3100;
-                text-decoration: none;
-            }
-
-            .odr-external-link {
-                // ../ otherwise it looks in styles folder
-                background: url(../../../extension/odrext/images/external-link.png) center right no-repeat;
-                padding-right: 17px;
-            }
-
-
-
-            .top-bar {
-                min-height:40px;
-                background-color:#05A;
-                color:#FFF;
-            }
-
-            .refine-button-link {
-                color:#3366ff;
-            }
-
-            .colheader-dropbox {
-                max-width:20px;
-            }
-
-            .colname {
-                white-space: nowrap;
-                font-weight:bold;
-            }
-
-            .invalid-row {
-                outline: medium solid #D60000;
-            }
-            .invalid-row > td {
-                outline: medium solid #D60000;
-            }
-
-            
-            .first-col-etype {
-                border-left-style:solid;
-                border-left-width: 5px;
-                border-left-color: black;
-            }
-            
-            #spreadsheet > tbody > tr > td {
-                outline: thin solid;
-
-            }
-
-            #spreadsheet > tbody > tr > th {
-                outline: thin solid;
-            }
-
-            #spreadsheet > tbody > tr > th > div > div {
-                margin-top:5px;
-                min-height:15px;                
-            }
-            
-            #spreadsheet > tbody > tr > td:nth-child(7) {
-                border-left-style:solid;
-                border-left-width: 5px;
-                border-left-color: black;
-            }
-            
-
-            .progress-bar-outer {
-                min-width:100%;
-                min-height:15px;
-                background-color:red;
-            }
-
-            .progress-bar-inner {                
-                min-height:15px;
-                background-color:green;
-            }
-
-            .downward-arrow{
-                margin-top:5px;
-                height:15px;
-            }
-
-            .downward-many-to-one-arrow{
-                margin-top:5px;
-                height:25px;
-            }
-
-            .colheader-body {
-                white-space:nowrap;
-                margin-left:5px;
-            }
-
-            .colheader-header {
-                white-space:nowrap;
-
-                text-align:left;
-            }
-
-        </style>
     </head>
     <body>
 
 
 
-        <div style="margin-bottom: 15px;  border:solid; border-width:2px; border-color:red; padding:2px; min-width:100%;">            
+        <div id="mockdoc-intro" class="mockdoc-descr">
             <h3>
-            <a   href="https://github.com/opendatatrentino/OpenDataRise/wiki/Mockups" >
-                ODR MOCKUPS 
-            </a>
-            <span style="font-weight:bold; padding-left:10px"> Entity Alignment cases v0.6 </span> <br/>
+                <a id="mockdoc-project"  href="https://github.com/opendatatrentino/OpenDataRise/wiki/Mockups" >
+                    
+                </a>
+                <span id="mockdoc-topic" >  </span> <br/>
             </h3>
             <br/>
-            <table class="revision-table">
+            <table class="mockdoc-revision-table">
 
                 <tr>
                     <th>
@@ -233,35 +55,63 @@
                     </td>
 
                 </tr>
+                <tr>
+                    <td>
+                        0.6.1
+                    </td>
+
+                    <td>
+                        26 nov 2014
+                    </td>
+                    <td>
+                        Made printable version
+                    </td>
+                    <td>
+                        David Leoni
+                    </td>
+
+                </tr>
+
             </table>
             <br/>
             Shows possible cases that can happen during reconciliation of rows for a hypotetical entity type <i> Tourism Resort </i>. <br/>
+
+            <div id="mockdoc-instructions">
+                <h4 >Instructions</h4>
+                <ul>
+                    <li> This is an interactive version of the mockups. You can also <a id="mockdoc-pdflink"> download a pdf version </a> (some non essential image parts are voluntarily cropped in the pdf version)</li>
+                    <li> Hover on red circles to see a description of the relative item </li>                    
+                    
+                    <li> Only Firefox browser with a recent version is supported</li>                
+                    
+                </ul>
+
+            </div>
+
+
             <h4>Assumptions</h4>
             <ul>
                 <li>incomplete entities are allowed - that is, there are not enough attributes to satisfy at least an identifieng set</li>
                 <li>inconsistent entities are allowed - it is possible to insert in the database an entity which has one identifying set equals to an existing entity but another identifying set which is different and cannot be merged</li>
             </ul>
-              
+
             <h4>Table description</h4>
             First five columns represent attributes from the dataset. Last two columns are other attributes from the etype. First seven rows only consider possible id results without considering eventual value updates and automerges. 
-            In last row (Moena) some GUI is proposed to visualize updated values and provenance. Actual editing and merging should be done in a separate Entity alignment panel.  
+            In last row (Moena) some GUI is proposed to visualize updated values and provenance. Actual editing and merging should be done in a separate Entity alignment panel.  <span id="odr-removal-notice">Notice project name bar and facets on the left were removed from this pdf version for space reasons. </span><br/>
             
-            <h4>Instructions</h4>
-            <ul>
-                <li> Hover on red circles to see a description of the relative item </li>
-                <li> Only Firefox browser with a recent version is supported</li>
-            </ul>
 
+            <p id="mockdoc-circle-descr">                
+                <span>We now describe the corresponding red circles shown in next page table: </span> <br/><br/>
+                
 
-
+            </p>
 
         </div>            
 
 
 
-
-        <div>
-            <div style="display:flex; align-items:center; margin-bottom: 2px;">
+        <div class="screen-table">
+            <div id="odr-upperbar">
                 <div style="display:flex; align-items:center;   padding:2px;">            
                     <a style="display:flex; align-items:center;"  href="index.html" >
                         <img src="img/odr-logo.png" height="30" style="color:#009999"> 
@@ -276,7 +126,7 @@
 
 
             <div style="display:flex; min-width:100%; ">
-                <div id="leftpart" style="padding-right:5px; max-width:300px">
+                <div id="leftpart">
                     <div id="nav-bar"  class="top-bar" style="display:flex; justify-content:space-between">
                         <button>
                             ◁
@@ -303,7 +153,7 @@
 
                     </div>
 
-                    <div id="left-tabs" style="border:solid; border-width:1px; min-height:100%; padding:5px; font-size: 0.7em">
+                    <div id="left-tabs" style="border:solid; border-width:1px; min-height:50%; padding:5px; font-size: 0.7em">
                         <ul>
                             <li><a href="#facet-panel"><span>Facet/Filter</span></a></li>
                             <li><a href="#undo-panel"><span>Undo/Redo 14</span></a></li>                        
@@ -334,7 +184,7 @@
                         <div style="width:50%"></div> <div class="refine-button-link" >&#60;&#60; First &#60; previous  </div><div>1 - 50  </div> <div class="refine-button-link">next &#62; </div><div class="refine-button-link">last &#62; &#62; </div>
                     </div>
 
-                    <table  id="spreadsheet" cellpadding="15">
+                    <table  class="spreadsheet" >
                         <tr class="etype-bar" >
                             <td style="background-color:#E6FFE5" colspan="6">Attributes from dataset</td>
                             <td style="background-color:#E5FFFE" class="first-col-etype" colspan="2" >Other attributes of etype <i>Tourism Resort</i></td>
@@ -430,7 +280,7 @@
                                     <div><img src="img/star.PNG"></div>
                                     <div><img src="img/flag.PNG"></div>
                                     <div>1.</div>
-                                    <div class="mockup-note" title="This row is in conflict with an existing entity, because for example it has one identifying set matching an entity in the db but has another identifying set which doesn't match the same entity">a)</div>
+                                    <div class="mockdoc-note" title="This row is in conflict with an existing entity, because for example it has one identifying set matching an entity in the db but has another identifying set which doesn't match the same entity">a)</div>
                                 </div>
 
                             </td>
@@ -467,7 +317,7 @@
                             </td>
                             <td >
 
-                                <div class="mockup-note" title="This could be a hypotetical structure within a cell. Actually we would need it only for arrays of structures (if we don't do decomposition instead)">j)</div>
+                                <div class="mockdoc-note" title="This could be a hypotetical structure within a cell. Actually we would need it only for arrays of structures (if we don't do decomposition instead)">j)</div>
                                 <table class="structure refine-datatype">
                                     <tr>
                                         <td> latitude: </td> <td> 65.4463 </td>
@@ -491,7 +341,7 @@
                                     <div><img src="img/star.PNG"></div>
                                     <div><img src="img/flag.PNG"></div>
                                     <div>2.</div>
-                                    <div class="mockup-note" title="This row resulted in a perfect match">b)</div>
+                                    <div class="mockdoc-note" title="This row resulted in a perfect match">b)</div>
                                 </div>
                             </td>
                             <td> 
@@ -544,7 +394,7 @@
                             <td >
                                 <div class="all-elem">
                                     <div><img src="img/star.PNG"></div><div><img src="img/flag.PNG"></div><div>3.</div>
-                                    <div class="mockup-note" title="This row was found incomplete so system declared it as <i> new </i>. As a consequence ODR asks the user to disambiguate it. Only after performing an unsuccessfull search the user can finally declare the row as <i> new </i>, like in next row for Caoria">c)</div>
+                                    <div class="mockdoc-note" title="This row was found incomplete so system declared it as <i> new </i>. As a consequence ODR asks the user to disambiguate it. Only after performing an unsuccessfull search the user can finally declare the row as <i> new </i>, like in next row for Caoria">c)</div>
 
                                 </div>
                             </td>
@@ -576,7 +426,7 @@
                             </td>
                             <td>
                             </td>
-                            
+
                             <td >
                                 <span class="refine-datatype"> 1</span>
                             </td>
@@ -589,7 +439,7 @@
                             <td >
                                 <div class="all-elem">
                                     <div><img src="img/star.PNG"></div><div><img src="img/flag.PNG"></div><div>4.</div>
-                                    <div class="mockup-note" title="This row was found incomplete so system declared it as <i> new </i>. As a consequence ODR asked the user to disambiguate it (showing Disambiguate in red as in previous row Cavalese example). After performing an unsuccessfull search the user finally declared the row as <i> new </i>">d)</div>
+                                    <div class="mockdoc-note" title="This row was found incomplete so system declared it as <i> new </i>. As a consequence ODR asked the user to disambiguate it (showing Disambiguate in red as in previous row Cavalese example). After performing an unsuccessfull search the user finally declared the row as <i> new </i>">d)</div>
                                 </div>
                             </td>
                             <td> 
@@ -645,14 +495,14 @@
                             <td >
                                 <div class="all-elem">
                                     <div><img src="img/star.PNG"></div><div><img src="img/flag.PNG"></div><div>5.</div>
-                                    <div class="mockup-note" title="This row had complete identifying set and was declared <i>new</i> by the system. User has to do nothing so ODR immediately displays it as <i> new </i>">e)</div>
+                                    <div class="mockdoc-note" title="This row had complete identifying set and was declared <i>new</i> by the system. User has to do nothing so ODR immediately displays it as <i> new </i>">e)</div>
                                 </div>
                             </td>
                             <td> 
                                 <div class="odr-tag meaning">Obereggen <span class="link-status">new</span></div>
                             </td>
                             <td >
-                                <div class="mockup-note" title="Sometimes an entity can have same name in two different languages">k)</div>
+                                <div class="mockdoc-note" title="Sometimes an entity can have same name in two different languages">k)</div>
                                 <div class="vertical-array">
                                     <div class="semtext">
                                         <div>
@@ -697,7 +547,7 @@
                                     </tr>
                                 </table>
                             </td>
-                            
+
                             <td >
                                 <span class="refine-datatype"> </span>
                             </td>
@@ -712,7 +562,7 @@
                             <td >
                                 <div class="all-elem">
                                     <div><img src="img/star.PNG"></div><div><img src="img/flag.PNG"></div><div>6.</div>
-                                    <div class="mockup-note" title="Input entity is incomplete. As a consequence, Entitypedia ID management failed to find a match and declared it as new. ODR asked user to disambiguate the row, and the user found out there is an incomplete entity on the server (because we allow inserting incomplete data) which matches the incomplete entity in the dataset">f)</div>
+                                    <div class="mockdoc-note" title="Input entity is incomplete. As a consequence, Entitypedia ID management failed to find a match and declared it as new. ODR asked user to disambiguate the row, and the user found out there is an incomplete entity on the server (because we allow inserting incomplete data) which matches the incomplete entity in the dataset">f)</div>
                                 </div>                                
 
                             </td>
@@ -746,7 +596,7 @@
                             </td>
                             <td>
                             </td>
-                            
+
                             <td >
 
                             </td>
@@ -761,7 +611,7 @@
                             <td >
                                 <div class="all-elem">
                                     <div><img src="img/star.PNG"></div><div><img src="img/flag.PNG"></div><div>7.</div>
-                                    <div class="mockup-note" title="A perfect match was found, and the found entity has an entity type Ski Resort which is more specific than the Tourism Resort of the table. <span class='todo'> This means the entity has more attributes than the ones we show in the table for Tourism Resort TODO decide what to do in this case </span>">g)</div>
+                                    <div class="mockdoc-note" title="A perfect match was found, and the found entity has an entity type Ski Resort which is more specific than the Tourism Resort of the table. <span class='mockdoc-todo'> This means the entity has more attributes than the ones we show in the table for Tourism Resort TODO decide what to do in this case </span>">g)</div>
                                 </div>                                 
 
                             </td>
@@ -813,7 +663,7 @@
                                     </tr>
                                 </table>
                             </td>
-                            
+
                             <td >
                                 <span class="refine-datatype"> 2</span>
                             </td>
@@ -828,7 +678,7 @@
                                 <div class="all-elem">
                                     <div><img src="img/star.PNG"></div><div><img src="img/flag.PNG"></div><div>8.</div>
 
-                                    <div class="mockup-note" title="Example of a merge. Displayed values can be either new from the dataset, values coming from the db or new values from the dataset that replace existing ones in the db. To distinguish them, we mark new values awith <i> new </i> tag, existing values with <i> prov </i> tag and modified values with <i> updated </i> tag. Hovering tags <i> prov </i> and <i> updated </i> gives further information about provenance and values to be replaced, respectively. To get a feeling of it, hovering works in this mockups.">h)</div>
+                                    <div class="mockdoc-note" title="Example of a merge. Displayed values can be either new from the dataset, values coming from the db or new values from the dataset that replace existing ones in the db. To distinguish them, we mark new values awith <i> new </i> tag, existing values with <i> prov </i> tag and modified values with <i> updated </i> tag. Hovering tags <i> prov </i> and <i> updated </i> gives further information about provenance and values to be replaced, respectively. To get a feeling of it, hovering works in this mockups.">h)</div>
                                 </div>                                    
 
                             </td>
@@ -841,7 +691,7 @@
                                     </div>        
 
                                 </div>                            
-                                <div class="mockup-note" title="Clicking here will open the entity alignment panel <span class='todo'>
+                                <div class="mockdoc-note" title="Clicking here will open the entity alignment panel <span class='mockdoc-todo'>
                                      TODO make panel pop up even in mock ups </span> " >i)</div>
 
 
@@ -879,7 +729,7 @@
                                     </div>
                                 </div>
 
-                                
+
                             </td>
                             <td >
                                 <div>
@@ -909,31 +759,31 @@
                                 <div>
                                     <div style="margin-bottom:15px; margin-right:-10px" class="cell-status-bar">                                        
                                         <div class="cell-status-box has-replace-tooltip" title="{latitude:12.352; longitude:82.32}">
-                                                updated
-                                            </div>
-                                    <table class="structure refine-datatype">
-                                        <tr>
-                                            <td> latitude: </td> <td> 12.1504 </td>
-                                        </tr>
-                                        <tr>
-                                            <td> longitude: </td> <td> 65.7444 </td>
-                                        </tr>
-                                    </table>
-                                </div>
+                                            updated
+                                        </div>
+                                        <table class="structure refine-datatype">
+                                            <tr>
+                                                <td> latitude: </td> <td> 12.1504 </td>
+                                            </tr>
+                                            <tr>
+                                                <td> longitude: </td> <td> 65.7444 </td>
+                                            </tr>
+                                        </table>
+                                    </div>
                             </td>
-                            
+
                             <td >
-                                
+
                                 <div  style="margin-bottom:50px; margin-right:-10px" class="cell-status-bar">
                                     <div class="cell-status-box has-bz-tooltip" title="">                                        
                                         prov
                                     </div> 
-                                    
+
                                 </div>                                 
                                 <div class="refine-datatype">
                                     2
                                 </div>
-                                    
+
                             </td>
                             <td >
 
@@ -950,7 +800,7 @@
                                 </div>
                             </td>
 
-                        </tr>                              
+                        </tr>        
 
                     </table>                
 
@@ -960,38 +810,25 @@
 
             </div>
 
+
+
             <div style="display:none">
                 <div id="tooltip-loc-turistiche-bz">
                     From dataset: <a href="http://dati.provincia.bz.it/località-turistiche.csv">http://dati.provincia.bz.it/località turistiche.csv </a> <br/>
                     imported with ODR project: <a href="http://odrtest/dati.provincia.bz.it/località-turistiche.csv">dati.provincia.bz.it/località turistiche.csv </a>
                 </div>
             </div>
-            <script src="externals/jquery-1.7.2.min.js"></script>        
-            <script src="externals/jquery-ui/jquery-ui-1.10.3.custom.js"></script>
-            <script src="odr-mockups.js"></script>
 
-            <script>
-                $("#left-tabs").tabs();
+        </div>
 
+            
+            
+            
+        <script src="externals/jquery-1.7.2.min.js"></script>        
+        <script src="externals/jquery-ui/jquery-ui-1.10.3.custom.js"></script>
+        <script src="externals/jspdf/jspdf.source.js"></script>
+        <script src="mockdoc.js"></script>
 
-                $(".has-bz-tooltip").tooltip({
-                    // tooltipClass: "???",
-                    content: function () {
-                        return $("#tooltip-loc-turistiche-bz")[0].outerHTML;
-                    }
-
-                });
-
-                $(".has-replace-tooltip").tooltip({
-                    // tooltipClass: "???",
-                    content: function () {
-                        return "Replaces:  <span style='font-style:italic'>" + this.title + "</span>  <br/>"
-                                + $("#tooltip-loc-turistiche-bz")[0].outerHTML;
-                    }
-
-                });
-
-
-            </script> 
+        <script src="odrmocks.js"></script>             
     </body>
 </html>
