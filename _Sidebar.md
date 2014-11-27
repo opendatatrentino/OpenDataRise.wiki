@@ -15,4 +15,3 @@ __OpenDataRise - Developers__
 __OpenRefine__
   * [[Architecture | Refine Architecture]]
   * [[Tech notes | Refine Tech Notes]]
-  * [[GUI | Refine GUI]]
