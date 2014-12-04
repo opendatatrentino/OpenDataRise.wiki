@@ -7,6 +7,8 @@ OpenRefine Technical Notes
 
 [GUI](Refine Tech Notes#gui)
 
+[Debugging and Patching](Refine Tech Notes#debugging-and-patching)
+
 ___
 
 
@@ -143,3 +145,16 @@ there are also: onPending, onError
 ```
 
 when history changes everything gets updated
+
+Debugging and Patching
+--------------------------------------
+
+Each patch to refine lives in its own branch. OpenDataRise has a 'view' of Refine consisting of all patches to Refine in [[odr-buffer branch| https://github.com/opendatatrentino/OpenDataRise/tree/odr-buffer]]
+
+Some useful commands while debugging original Refine:
+
+```
+"%ANT_HOME%\bin\ant.bat" -f build.xml server_test
+
+dav.bat /x refine.context_path=/bla
+```
