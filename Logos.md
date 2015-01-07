@@ -1,5 +1,5 @@
 
-We have  various .png files plus an <a href="images/odr-logos.svg"> svg file </a> containing all logo versions (right click and use Download link as... to get it).
+We have  various .png files plus an <a href="images/odr-logos.svg"> svg file </a> containing all logo versions (right click and use Download link/image to get them).
 
 #### 100px width 
 
