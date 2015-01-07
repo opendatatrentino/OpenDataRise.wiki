@@ -1,6 +1,4 @@
 
-We have some logos: 
-
 We have an <a href="images/odr-logos.svg" download> svg file </a> containing all logo versions, plus various .png files:
 
 #### 100px width 
