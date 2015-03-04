@@ -10,5 +10,5 @@ These interactive mockups supersede [[Mockups document 1.1.x | deliverables/open
 
 #### Step 5: Entity Alignment
 
-<a href="https://rawgit.com/wiki/opendatatrentino/OpenDataRise/mockups/entity-alignment-1.html" >Entity alignment cases v0.6 </a> 
+<a href="http://opendatatrentino.github.io/OpenDataRise/mockups/entity-alignment-1.html" >Entity alignment cases v0.6 </a> 
 
