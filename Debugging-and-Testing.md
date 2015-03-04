@@ -99,6 +99,8 @@ odrapp/
   - conf-template
       |- debug
            |- jetty-override-web.xml 
+      |- test
+           |- jetty-override-web.xml 
       |- deploy      
       |- logback.xml
             
@@ -118,11 +120,17 @@ odrapp/
 
 #### Webapp parameters
 
-Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. Both jetty when debugging and Tomcat on deployment will read this file. When debugging, parameters should be changed by acting on file _jetty-override-web.xml_ . You can find a template version of this file in _/conf-template_ folder, which is versioned and should not be changed. To use the template, copy it to the private _/conf_ folder and edit as you please. All the content in the _/conf_ folder is not versioned and can thus contain passwords. 
+Most of the parameters of ODR along with their description and default values can be found in _web.xml_, which is versioned and should not be changed when debugging/testing. Both jetty when debugging and Tomcat on deployment will read this file. Overrides to web.xml can be found in _conf-template/_ folder, divided by category _debug_, _test_ and _deploy_. This folder is versioned and should not be changed. Further overrides can be placed in the folder _conf/_: all of its content is not versioned and can thus contain passwords.
 
-**TODO** Currently _sweb-webapi-model.properties_ contains passwords AND is versioned! We must find a way to eliminate it.
+**Debugging**: parameters should be changed by acting on file _conf/debug/jetty-override-web.xml_ . You can find a template version of this file in _/conf-template/debug_ folder. To use the template, copy it to the private _/conf/debug_ folder and edit as you please.
 
-**TODO** Currently _context.xml_ contains passwords AND is versioned!, we must find a way to eliminate it.
+**Testing**: parameters should be changed by acting on file _conf/test/jetty-override-web.xml_ . You can find a template version of this file in _/conf-template/test_ folder. To use the template, copy it to the private _/conf/test_ folder and edit as you please.
+
+**Deploy**: **TODO** Deployment can only be done on Tomcat 7. Unfortunatly all deploy config stays in _odrweb/src/java/webapp/META-INF/context.xml_, which contains passwords AND is versioned! We must find a way to eliminate it.
+
+**TODO** Currently _odrweb/src/main/resources/META-INF/sweb-webapi-model.properties_ contains passwords AND is versioned! We must find a way to eliminate it.
+
+
 
 
 #### Logging
