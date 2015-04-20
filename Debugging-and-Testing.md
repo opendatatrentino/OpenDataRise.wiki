@@ -91,7 +91,7 @@ TODO write how to call apply history with json object
 
 ### Configuration
 
-The general philosofy of ODR is that defualt configuration should stay in the [`web.xml`](https://github.com/trentorise/podr/blob/master/odrweb/src/main/webapp/WEB-INF/web.xml) file inside the WAR, while your custom configuration should stay _outside_ the built WAR. Thus, when deploying the WAR in a container, you should tell the container the path to a file external from the WAR that will override the [`web.xml`](https://github.com/trentorise/podr/blob/master/odrweb/src/main/webapp/WEB-INF/web.xml) inside. With Jetty it's easy because you can provide Jetty with a file having exactly the same format as `web.xml`, while for Tomcat is slightly more complicated because you have to use a file called `context.xml` which has a syntax different from `web.xml`.
+The general philosophy of ODR is that default configuration should stay in [`web.xml`](https://github.com/trentorise/podr/blob/master/odrweb/src/main/webapp/WEB-INF/web.xml) file inside the WAR, while your custom configuration should stay _outside_ the built WAR. Thus, when deploying the WAR in a container, you should tell the container the path to a file external from the WAR that will override the [`web.xml`](https://github.com/trentorise/podr/blob/master/odrweb/src/main/webapp/WEB-INF/web.xml) inside. With Jetty it's easy because you can give it a file having exactly the same format as `web.xml`, while for Tomcat is slightly more complicated because you have to use a file called `context.xml` which has a syntax different from `web.xml`.
 
 According to the usage scenario, different configuration is used from these files:
 
