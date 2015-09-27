@@ -12,6 +12,7 @@ __OpenDataRise - Developers__
   * [[Coding style]]
   * [[Debugging and Testing]]
       * [[Datasets for testing]]
+  * [[Other resources]]
 
 __OpenRefine__
   * [[Architecture | Refine Architecture]]
