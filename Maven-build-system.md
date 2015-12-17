@@ -21,14 +21,18 @@ __NOTE: Instructions here are for code staying in a private repo. When project i
 #### 0.3.x branch
 
 **JDK**:  >= 1.6 (either OpenJDK or Oracle JDK)
+
 **Maven**: 3.0.5  Other versions of Maven are currently not supported .
+
 **IDE** : ODR and dependencies are edited best with Netbeans 8.1, Eclipse might need some setup
 
 
 #### master branch (0.4.x)
 
 **JDK**:  >= 1.7 (either OpenJDK or Oracle JDK)
+
 **Maven**: 3.3.9 maybe versions >= 3.1.0 work as well
+
 **IDE**: ODR and dependencies are edited best with Eclipse Mars, as with Netbeans we got problems editing dependencies with annotations, see <a href="https://github.com/opendatatrentino/tod-commons/wiki#ide-setup" target="_blank"> tod-commons wiki </a> for more info.
 
 ### Build and run
