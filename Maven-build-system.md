@@ -1,3 +1,5 @@
+Last changed: December 17th, 2015
+
 Project build is mavenized and the output WAR file can be easily deployed to Tomcat. 
 
 [Build and run](Maven build system#build-and-run)
@@ -15,10 +17,13 @@ __NOTE: Instructions here are for code staying in a private repo. When project i
 
 
 
-### Prerequisites
+### Introduction and prerequisites
 
+Project is currently split into two development branches, the stable named `branch-0.3` and the unstable in `master`, with series 0.4.x. They have the following prerequisites:
 
 #### 0.3.x branch
+
+This branch holds versions of odr that somewhat work with a dozen of different types of CSV datasets.
 
 **JDK**:  >= 1.6 (either OpenJDK or Oracle JDK)
 
@@ -29,9 +34,11 @@ __NOTE: Instructions here are for code staying in a private repo. When project i
 
 #### master branch (0.4.x)
 
+This branch holds a more modular version of ODR with several improvements addressing maintenability of the system. Currently may not even compile.
+
 **JDK**:  >= 1.7 (either OpenJDK or Oracle JDK)
 
-**Maven**: 3.3.9 maybe versions >= 3.1.0 work as well
+**Maven**: 3.3.9 (maybe versions >= 3.1.0 work as well)
 
 **IDE**: ODR and dependencies are edited best with Eclipse Mars, as with Netbeans we got problems editing dependencies with annotations, see <a href="https://github.com/opendatatrentino/tod-commons/wiki#ide-setup" target="_blank"> tod-commons wiki </a> for more info.
 
@@ -41,14 +48,14 @@ To build/run the project:
 
 1) Clone it in your computer:
 
-```
 public one:
+
+```bash
 git clone https://github.com/opendatatrentino/OpenDataRise.git
-
-private one:
-For the private one address, ask david.leoni at unitn.it
-
 ```
+
+private one: For the private one address, ask david.leoni at unitn.it
+
 
 2) Configure and build
 
@@ -56,7 +63,7 @@ Code is divided in 2 big modules: Refine main module in `/main`, and ODR web in 
 
 2.1) Set Maven `settings.xml` properties:
 
-Your Maven  `USER-DIR/.m2/settings.xml` folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use  you can check the [private OpenDataRise wiki](https://github.com/trentorise/podr/wiki) 
+Your Maven  `USER-DIR/.m2/settings.xml` folder must have some properties set in order for odr to compile and run properly. Here we put only a template to follow. For a list of testing services addresses to use  you can check the private OpenDataRise documentation named disi-odr-docs.
 
 ```
 <servers>
@@ -82,10 +89,9 @@ Your Maven  `USER-DIR/.m2/settings.xml` folder must have some properties set in 
 
 2.3) build everything:
 
-To build everything (tests are skipped during build in Netbeans):
+To build everything (note integration tests will be executed and they might fail, still the WAR is produced anyway in `target/` folder):
 
-```
-
+```bash
 cd OpenDataRise
 mvn clean install
 
