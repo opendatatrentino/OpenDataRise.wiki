@@ -9,7 +9,7 @@
 
 ### Testing the server
 
-OpenDataRise tests are in `/odrweb` module. They are divided in regular tests and integration tests which end with `ITCase.java`.
+OpenDataRise tests are in `/odrweb` module. They are divided in regular tests and integration tests which end with `IT.java`.
 
 Tests are written with the TestNG testing framework, which is fully compatible with Maven. To run regular tests:
 
@@ -64,7 +64,7 @@ Since Jetty directly uses files and classes present in their original location, 
 
 To quickly reach a step for `Impianti di risalita` dataset, run server in `debug` mode (not `debug integration` mode!) and type in the browser javascript console:
 
-```
+```javascript
 Odr.debug.reachImpiantiDiRisalitaStep(X)
 
 ```
@@ -75,7 +75,7 @@ putting a number from 2 to 6 for X. You will be then automatically redirected to
 
 During testing, for long text user might be required to manually disambiguate lots of tags. This handy command, to be typed in the browser javascript console, disambiguates everything at once: 
 
-```
+```javascript
 Odr.debug.massDisambiguate()
 ```
 
@@ -83,7 +83,7 @@ Odr.debug.massDisambiguate()
 
 This function in the browser allows to access history as JSON object:
 
-```
+```javascript
 ui.historyPanel._data
 ```
 
