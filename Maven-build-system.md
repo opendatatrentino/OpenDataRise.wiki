@@ -27,7 +27,7 @@ This branch holds versions of odr that somewhat work with a dozen of different t
 
 **JDK**:  >= 1.6 (either OpenJDK or Oracle JDK)
 
-**Maven**: 3.0.5  Other versions of Maven are currently not supported .
+**Maven**: 3.3.9 (maybe versions >= 3.1.0 work as well)
 
 **IDE** : ODR and dependencies are edited best with Netbeans 8.1, Eclipse might need some setup
 
@@ -48,6 +48,8 @@ To build/run the project:
 
 1) Clone it in your computer:
 
+
+1.1) 
 public one:
 
 ```bash
@@ -56,6 +58,12 @@ git clone https://github.com/opendatatrentino/OpenDataRise.git
 
 private one: For the private one address, ask david.leoni at unitn.it
 
+1.2) Checkout the branch you want to use, for es. `branch-0.3`:
+
+
+```bash
+git checkout branch-0.3
+```
 
 2) Configure and build
 
