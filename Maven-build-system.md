@@ -46,17 +46,19 @@ This branch holds a more modular version of ODR with several improvements addres
 
 To build/run the project:
 
-1) Clone it in your computer:
+1) Clone and select desired branch:
 
 
-1.1) 
-public one:
+1.1a) Clone from public repository (very old non-functional code):
 
 ```bash
 git clone https://github.com/opendatatrentino/OpenDataRise.git
 ```
 
-private one: For the private one address, ask david.leoni at unitn.it
+1.1b) Clone from private repository (latest code):
+
+For the private one address, ask david.leoni at unitn.it
+
 
 1.2) Checkout the branch you want to use, for es. `branch-0.3`:
 
