@@ -46,7 +46,7 @@ This branch holds a more modular version of ODR with several improvements addres
 
 To build/run the project:
 
-1) Clone and select desired branch:
+1) Clone and select desired branch
 
 
 1.1a) Clone from public repository (very old non-functional code):
