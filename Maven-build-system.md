@@ -107,11 +107,7 @@ mvn clean install
 
 A WAR in `/odrweb/target/` will be produced. Using right-click `Build` or `Clean and build` on odrweb module in Netbeans will only produce an exploded WAR under `/odrweb/target/odrweb-VERSION`.
 
-3) Test it:
-
-See [Debugging and Testing page](https://github.com/opendatatrentino/OpenDataRise/wiki/Debugging and Testing#testing-the-server)
-
-4) Run it. There are five run modes: `debug`, `debug-integration`, `desktop`, `server` and `demo-server`. Currently, the only supported modes are `debug`, `debug-integration`, and `server`, which is the default mode. The mode in which ODR will run is indicated in file `odrweb/src/main/webapp/WEB-INF/web.xml`
+3) Run it to check everyhing works fine. There are five run modes: `debug`, `debug-integration`, `desktop`, `server` and `demo-server`. Currently, the only supported modes are `debug`, `debug-integration`, and `server`, which is the default mode. The mode in which ODR will run is indicated in file `odrweb/src/main/webapp/WEB-INF/web.xml`
 
 To run ODR with an embedded tomcat server:
 
@@ -120,17 +116,21 @@ cd odrweb
 mvn tomcat7:run-war
 ```
 
-This will run an instance available at http://localhost:5555/odrweb
+This will run an instance available at <a href="http://localhost:5555/odrweb" target="_blank">http://localhost:5555/odrweb</a>. 
+By default configuration for tomcat is taken from `conf-template/deploy/tomcat/context.xml` and uses demo services. See [Configuration paragraph in Debugging and Testing](https://github.com/opendatatrentino/OpenDataRise/wiki/Debugging%20and%20Testing#configuration) on how to configure it. 
 
 The embedded tomcat server is intended to mimic a production setting, but building the WAR takes too long for iterative development. For this purpose, see next paragraph.
 
-5) Develop/Debug it
+4) Develop/Debug it
 
 See [Debugging and Testing page](https://github.com/opendatatrentino/OpenDataRise/wiki/Debugging and Testing#debugging)
 
 ### Deploy
 
-For now deploying is manual, go to tomcat admin interface and upload the war. Before deploying, you might run
+For now deploying is manual, go to tomcat admin interface and upload the war. See [Configuration paragraph in Debugging and Testing](https://github.com/opendatatrentino/OpenDataRise/wiki/Debugging%20and%20Testing#configuration) on how to configure it. 
+
+
+Before deploying, you might run
 
 ```bash
 mvn animal-sniffer:check
