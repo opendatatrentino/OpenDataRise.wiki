@@ -160,7 +160,7 @@ You will then have to instruct the container how to to authenticate user groups 
 
 #### Logging
 
-Logging is configured by `conf/logback.xml` . This file is used when debugging, testing and also in server mode. When debugging with Jetty, ODR will automatically pick `logback.xml` from the private _conf/_ folder, if present, otherwise will take `/conf-template/logback.xml`. `conf/public/logback.xml` is used also in server mode because when building the WAR the file is copied to the `WEB-INF/` directory.
+Logging is configured by `conf/logback.xml` . This file is used when debugging, testing and also in server mode. When debugging with Jetty, ODR will automatically pick `logback.xml` from the private `conf/` folder, if present, otherwise will take `conf-template/logback.xml`. The latter is used also in server mode because when building the WAR the file is copied to the `WEB-INF/` directory.
 
 **Server logging**: to configure logging in `server` mode, it's possible to pass to Tomcat an external `logback.xml` by setting in the external `context.xml` an absolute path to the file like this:
 
