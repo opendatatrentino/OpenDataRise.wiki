@@ -7,7 +7,6 @@ OpenRefine Technical Notes
 
 [GUI](Refine Tech Notes#gui)
 
-[Debugging and Patching](Refine Tech Notes#debugging-and-patching)
 
 ___
 
