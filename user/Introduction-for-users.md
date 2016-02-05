@@ -1,1 +1,0 @@
-The project is still in developing stage, so for now you can only find information for developers in the [[Wiki Home | Home]]

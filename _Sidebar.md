@@ -15,6 +15,5 @@ __OpenDataRise - Developers__
   * [[Other resources]]
 
 __OpenRefine__
-  * [[Architecture | Refine Architecture]]
   * [[Tech notes | Refine Tech Notes]]
 

@@ -1,6 +1,10 @@
-[Code keywords](Coding style#code-keywords)
+[Code keywords](#code-keywords)
 
-[Localization](Coding style#localization)
+[Localization](#localization)
+
+[Quality management](#quality-management)
+
+[Debugging and Patching](#debugging-and-patching)
 
 ___________________________________________________________
 
@@ -70,7 +74,16 @@ Not-so-clean code is marked with
 
 #### odr todo
 
+
+### Quality management
+
+For code quality management we are using SonarQube with Javascript plugin. Inside the code we adopted tags from JSR 305 in the implementation of findbugs. When deploying, we use [Animal sniffer maven plugin](http://mojo.codehaus.org/animal-sniffer-maven-plugin/) to ensure only JDK api <= 1.7 are used in the project.
+
+
 ### Localization
 For displaying dates/numbers/currency we use Globalize.js. Don't use functions that change capitalization to display text. Let translators deal with it. When using capitalization to normalize text for searching, remember to include the locale, i.e. mystring.toLowerCase(Locale.ITALIAN)
 
+### Debugging and Patching
+
+Each patch to refine lives in its own branch. OpenDataRise has a 'view' of Refine consisting of all patches to Refine in [odr-buffer branch]( https://github.com/opendatatrentino/OpenDataRise/tree/odr-buffer)
 
