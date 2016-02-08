@@ -7,9 +7,9 @@
 
 ___________________________
 
-### Getting started
+### Introduction
 
-Project is currently split into two series [0.3](#0.3-series) and [0.4](#0.4-series):Checking out the branch
+Project is currently split into two series [0.3](#0.3-series) and [0.4](#0.4-series):
 
 
 #### 0.3 series
@@ -24,8 +24,8 @@ Holds versions of ODR that somewhat work with a dozen of different types of CSV 
 
 In particular, there are:
 
-- `branch-0.3`: holds 0.3.x series with clean commits
-- `dev-0.3`: holds 0.3.x series with possibly unclean commits, it's used for testing features and integration
+- `branch-0.3`: holds _0.3.x_ series with clean commits
+- `dev-0.3`: holds _0.3.x_ series with possibly unclean commits, it's used for testing features and integration
 
 #### 0.4 series
 
@@ -38,8 +38,8 @@ Holds a more modular version of ODR with several improvements addressing maintai
 **IDE**: ODR and dependencies are edited best with Eclipse Mars, as with Netbeans we got problems editing dependencies with annotations, see <a href="https://github.com/opendatatrentino/tod-commons/wiki#ide-setup" target="_blank"> tod-commons wiki </a> for more info.
 
 
-- `master`: holds 0.4.x series with clean commits
-- `dev`: holds 0.4.x series with possibly unclean commits, it's used for testing features and integration
+- `master`: holds _0.4.x_ series with clean commits
+- `dev`: holds _0.4.x_ series with possibly unclean commits, it's used for testing features and integration
 
 
 ### Getting started
