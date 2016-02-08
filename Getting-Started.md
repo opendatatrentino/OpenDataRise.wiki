@@ -47,7 +47,7 @@ Holds a more modular version of ODR with several improvements addressing maintai
 - `dev`: holds _0.4.x_ series with possibly unclean commits, it's used for testing features and integration
 
 
-### Getting started
+### Checking out
 
 
 1) Clone from private repository for latest code:
