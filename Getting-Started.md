@@ -29,7 +29,7 @@ Holds versions of ODR that somewhat work with a dozen of different types of CSV 
 
 In particular, there are:
 
-- `branch-0.3`: holds _0.3.x_ series with clean commits
+- `master-0.3`: holds _0.3.x_ series with clean commits
 - `dev-0.3`: holds _0.3.x_ series with possibly unclean commits, it's used for testing features and integration
 
 #### 0.4 series
@@ -57,11 +57,11 @@ git clone PUT_REPO_ADDRESS
 ```
 
 
-2) Checkout the branch you want to use, for es. `branch-0.3`:
+2) Checkout the branch you want to use, for es. `master-0.3`:
 
 
 ```bash
-git checkout branch-0.3
+git checkout master-0.3
 ```
 
 3) Follow documentation written inside the branch code in file `docs/devs/README.md`
