@@ -7,6 +7,8 @@
 
 ___________________________
 
+**NOTE: Current public code is outdated. Latest code is in a private repository, when project reaches a sufficient level of stability we will merge changes into the public repo. We keep this wiki updated, though, so you can get an idea of how the project will look like. We are also gradually releasing dependencies which are listed in the <a href="https://github.com/opendatatrentino/OpenDataRise" target="_blank">project README</a>**
+
 ### Introduction
 
 Project is currently split into two series [0.3](#0.3-series) and [0.4](#0.4-series):
