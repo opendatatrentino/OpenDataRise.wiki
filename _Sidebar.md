@@ -4,6 +4,7 @@ __OpenDataRise - Users__
 
 __OpenDataRise - Developers__
   * [[Home]]
+  * [[Contributing]]
   * [[Mockups  | Mockups]]
   * [[Coding style]]
   * [[Datasets for testing]]
